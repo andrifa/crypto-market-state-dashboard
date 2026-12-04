@@ -1,0 +1,1194 @@
+{
+  "updated_utc": "2026-12-04T01:01:52Z",
+  "date": "2026-12-04",
+  "price_btc": 53027,
+  "regime": "Bear",
+  "trend_regime": "Neutral",
+  "headline": "BEARISH",
+  "headline_tag": "Down 34% in a month after a quantum security scare",
+  "direction": "weakening",
+  "sentiment_band": "Extreme Fear",
+  "sentiment_label": "Extreme Fear",
+  "conviction": 74,
+  "conviction_level": "HIGH",
+  "cycle": "transition",
+  "cycle_label": "transition phase",
+  "action": {
+    "title": "CUT / defend tightly with a stop-loss",
+    "detail": "Keep acquisition running but defend it tightly: the headline is BEARISH with high confidence, Bitcoin is about 34% lower than a month ago and near $53,027 after a quantum security scare, fear is at 6 out of 100, and the Rally watch drop window opened on 3 December. The Fed meets on 8-9 December with a rate rise widely expected. Hold promotions, put every acquisition campaign on a 30-day return stop-loss and pause the ones that miss it, trim spend aimed at active traders (they tend to leave before conditions improve), and move messaging toward safety, stablecoins and education. Keep a reserve rather than cutting to zero; step acquisition back up only once price closes above the 200-week average ($68,867) and then the 200-day average ($71,068). This is a budget posture, not trading advice."
+  },
+  "reasons": [
+    "Down about 34% over 30 days and about 11.5% over the last 7 days.",
+    "Price is about 25% under its 50-day average, 44 days in a row.",
+    "Fear & Greed is 6 (extreme fear) after an NSA-triggered quantum security scare.",
+    "The Fed meets on 8-9 December, with a rate rise priced as near-certain."
+  ],
+  "watch": "Fear is at 6 out of 100, yet bets on a rise made with borrowed money still outnumber bets on a fall about four to one, so another slip could force many of them closed. A close above $55,250 and then $64,717 would be the first sign the fall is easing; a close below $52,853 (the 30-day low) would deepen it.",
+  "analysis": [
+    "Bottom line: the headline stays BEARISH, now with HIGH confidence, after Bitcoin fell about 10% in a day to near $53,027 on a quantum-computing security scare; today calls for calm, safety-first messages and no promotions. Short term, the mood is in deep fear: Fear & Greed is at 6 out of 100, and price is about 25% under its 50-day average after 44 days in a row below it. News is pushing the mood lower: after a US NSA warning, Cloudflare's CEO said the encryption Bitcoin uses should be assumed at risk from faster quantum progress (PANews, CoinDesk), although Coinbase and Bitcoin developers say there is no immediate threat. A normal week lately swings about $4,658, so a close above $55,250 (the top of a typical week's swing) would turn the week up, a close below $52,853 (the 30-day low) would turn it down, and in between it stays choppy; $68,867 (the 200-week average) is the level for the longer picture, and a plain 'is my Bitcoin safe' answer matters more this week than any offer.",
+    "The next month leans clearly down: price is about 34% lower than a month ago, and the Rally watch drop signal opened on 3 December. The Fed meets on 8-9 December with a rate rise priced as almost certain, and November inflation figures follow on 10 December (The Block). Bitcoin would have to win back $70,765 (the 50-day average) before the month can firm up, and only above $86,603 (the 90-day high) is there real room to climb. Keep bigger campaigns until after the Fed meeting; a calm Fed outcome and a steady week above $55,250 would be the first easing sign.",
+    "Long term, the picture is flat-to-soft rather than broken, which is why the headline (the next month or two) is BEARISH while the long-term trend still reads flat: the 200-day average is still edging up (about 2% over 90 days), but price is about 25% under it and about 57% below its all-time high. Glassnode reports price touching the average buying cost of all Bitcoin holders for the first time since March 2023 (PANews), a zone where past down-cycles spent months. The recovery is only back on track while Bitcoin closes above $71,068 (the 200-day average); $68,867 (the 200-week average) is the floor price has already broken, and $124,753 (the all-time high) stays the far marker. Bitcoin developers aim to propose a quantum-safety upgrade around January 2027 (PANews), which could ease the worry, while more weeks under the 200-week average would make keeping existing users the main use of budget."
+  ],
+  "team_notes": {
+    "marketing": "Defend and reassure: the headline is BEARISH with high confidence and the Rally watch drop window is open, so hold promotions, keep acquisition on a tight 30-day return stop-loss and lead with calm 'is my Bitcoin safe' and explainer content until after the Fed meeting on 8-9 December."
+  },
+  "changed_today": null,
+  "levels": {
+    "high_30d": 75942,
+    "low_30d": 52853,
+    "high_90d": 86603,
+    "low_90d": 52853,
+    "ma_50": 70765,
+    "ma_200": 71068,
+    "ma_200w": 68867,
+    "ath": 124753
+  },
+  "scenarios": {
+    "price": 53027,
+    "up": {
+      "level": 68867,
+      "name": "200-week average",
+      "next": [
+        {
+          "level": 70765,
+          "name": "50-day average"
+        },
+        {
+          "level": 75942,
+          "name": "30-day high"
+        }
+      ]
+    },
+    "down": {
+      "level": 52853,
+      "name": "30-day low",
+      "next": []
+    },
+    "range": [
+      52853,
+      68867
+    ],
+    "short": {
+      "typical_week_swing": 4658,
+      "low": 52853,
+      "high": 55250,
+      "up": {
+        "level": 55250,
+        "name": "top of a typical week's swing",
+        "next": [
+          {
+            "level": 68867,
+            "name": "200-week average"
+          },
+          {
+            "level": 70765,
+            "name": "50-day average"
+          }
+        ]
+      },
+      "down": {
+        "level": 52853,
+        "name": "30-day low",
+        "next": []
+      }
+    }
+  },
+  "rally_watch": {
+    "state": "drop",
+    "ret_7d": -0.1151,
+    "threshold": 0.08,
+    "window_days": 14,
+    "needs_up": 64717,
+    "needs_down": 55129,
+    "last_rally": {
+      "date": "2026-09-21",
+      "days_ago": 74
+    },
+    "last_drop": {
+      "date": "2026-12-03",
+      "days_ago": 1
+    },
+    "episode": {
+      "date": "2026-12-03",
+      "days_ago": 1
+    },
+    "stats": {
+      "generated": "2026-10-19",
+      "gtv_period": [
+        "2024-01-01",
+        "2026-08-31"
+      ],
+      "threshold": 0.08,
+      "window_days": 14,
+      "method": "GTV vs its own 28-day normal, weekday-adjusted, 7-day smoothed; each episode counted once; luck check vs random days. Ratios only.",
+      "rally": {
+        "non_stable": {
+          "episodes": 21,
+          "separate": 8,
+          "d0": {
+            "avg_pct": 16,
+            "typical_pct": 2,
+            "luck_p": 0.107,
+            "above_10pct_share": 38,
+            "above_10pct_share_random": 29,
+            "first_half_pct": 19,
+            "second_half_pct": 3,
+            "n_second_half": 5
+          },
+          "d7": {
+            "avg_pct": 42,
+            "typical_pct": 6,
+            "luck_p": 0.007,
+            "above_10pct_share": 52,
+            "above_10pct_share_random": 31,
+            "first_half_pct": 44,
+            "second_half_pct": 36,
+            "n_second_half": 5
+          },
+          "d14": {
+            "avg_pct": 55,
+            "typical_pct": 9,
+            "luck_p": 0.002,
+            "above_10pct_share": 71,
+            "above_10pct_share_random": 33,
+            "first_half_pct": 64,
+            "second_half_pct": 27,
+            "n_second_half": 5
+          },
+          "d28": {
+            "avg_pct": 63,
+            "typical_pct": 10,
+            "luck_p": 0.002,
+            "above_10pct_share": 43,
+            "above_10pct_share_random": 31,
+            "first_half_pct": 84,
+            "second_half_pct": -5,
+            "n_second_half": 5
+          }
+        },
+        "stable": {
+          "episodes": 21,
+          "separate": 8,
+          "d0": {
+            "avg_pct": 4,
+            "typical_pct": 1,
+            "luck_p": 0.28,
+            "above_10pct_share": 38,
+            "above_10pct_share_random": 28,
+            "first_half_pct": 3,
+            "second_half_pct": 9,
+            "n_second_half": 5
+          },
+          "d7": {
+            "avg_pct": 9,
+            "typical_pct": 1,
+            "luck_p": 0.102,
+            "above_10pct_share": 48,
+            "above_10pct_share_random": 29,
+            "first_half_pct": 7,
+            "second_half_pct": 14,
+            "n_second_half": 5
+          },
+          "d14": {
+            "avg_pct": 5,
+            "typical_pct": 1,
+            "luck_p": 0.279,
+            "above_10pct_share": 38,
+            "above_10pct_share_random": 29,
+            "first_half_pct": 2,
+            "second_half_pct": 13,
+            "n_second_half": 5
+          },
+          "d28": {
+            "avg_pct": 18,
+            "typical_pct": 1,
+            "luck_p": 0.001,
+            "above_10pct_share": 62,
+            "above_10pct_share_random": 31,
+            "first_half_pct": 20,
+            "second_half_pct": 10,
+            "n_second_half": 5
+          }
+        }
+      },
+      "drop": {
+        "non_stable": {
+          "episodes": 16,
+          "separate": 7,
+          "d0": {
+            "avg_pct": -2,
+            "typical_pct": 2,
+            "luck_p": 0.216,
+            "above_10pct_share": 38,
+            "above_10pct_share_random": 29,
+            "first_half_pct": -10,
+            "second_half_pct": 15,
+            "n_second_half": 5
+          },
+          "d7": {
+            "avg_pct": -5,
+            "typical_pct": 6,
+            "luck_p": 0.094,
+            "above_10pct_share": 31,
+            "above_10pct_share_random": 31,
+            "first_half_pct": -18,
+            "second_half_pct": 24,
+            "n_second_half": 5
+          },
+          "d14": {
+            "avg_pct": -15,
+            "typical_pct": 9,
+            "luck_p": 0.009,
+            "above_10pct_share": 19,
+            "above_10pct_share_random": 33,
+            "first_half_pct": -22,
+            "second_half_pct": 2,
+            "n_second_half": 5
+          },
+          "d28": {
+            "avg_pct": -10,
+            "typical_pct": 10,
+            "luck_p": 0.015,
+            "above_10pct_share": 25,
+            "above_10pct_share_random": 31,
+            "first_half_pct": -8,
+            "second_half_pct": -14,
+            "n_second_half": 5
+          }
+        }
+      },
+      "new_users": {
+        "period": [
+          "2024-01-01",
+          "2026-08-31"
+        ],
+        "rally": {
+          "episodes": 21,
+          "signups": {
+            "d3": {
+              "avg_pct": 5,
+              "typical_pct": 1,
+              "luck_p": 0.416
+            },
+            "d7": {
+              "avg_pct": 6,
+              "typical_pct": 1,
+              "luck_p": 0.437
+            },
+            "d14": {
+              "avg_pct": 14,
+              "typical_pct": 2,
+              "luck_p": 0.07
+            },
+            "d28": {
+              "avg_pct": 19,
+              "typical_pct": 2,
+              "luck_p": 0.034
+            }
+          },
+          "first_deposits": {
+            "d3": {
+              "avg_pct": 8,
+              "typical_pct": 1,
+              "luck_p": 0.19
+            },
+            "d7": {
+              "avg_pct": 9,
+              "typical_pct": 2,
+              "luck_p": 0.301
+            },
+            "d14": {
+              "avg_pct": 24,
+              "typical_pct": 2,
+              "luck_p": 0.003
+            },
+            "d28": {
+              "avg_pct": 27,
+              "typical_pct": 0,
+              "luck_p": 0.004
+            }
+          }
+        },
+        "drop": {
+          "episodes": 16,
+          "signups": {
+            "d3": {
+              "avg_pct": -5,
+              "typical_pct": 1,
+              "luck_p": 0.025
+            },
+            "d7": {
+              "avg_pct": -10,
+              "typical_pct": 1,
+              "luck_p": 0.0
+            },
+            "d14": {
+              "avg_pct": -16,
+              "typical_pct": 2,
+              "luck_p": 0.0
+            },
+            "d28": {
+              "avg_pct": -16,
+              "typical_pct": 2,
+              "luck_p": 0.0
+            }
+          },
+          "first_deposits": {
+            "d3": {
+              "avg_pct": -3,
+              "typical_pct": 1,
+              "luck_p": 0.066
+            },
+            "d7": {
+              "avg_pct": -6,
+              "typical_pct": 2,
+              "luck_p": 0.026
+            },
+            "d14": {
+              "avg_pct": -15,
+              "typical_pct": 2,
+              "luck_p": 0.0
+            },
+            "d28": {
+              "avg_pct": -14,
+              "typical_pct": 0,
+              "luck_p": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "recent": {
+    "vs_ma50_pct": -0.2507,
+    "days_below_ma50": 44,
+    "ret_30d": -0.3405,
+    "from_high_30d": -0.3017
+  },
+  "scores": {
+    "sentiment": -0.425,
+    "momentum": -0.365,
+    "trend": -0.092
+  },
+  "context": {
+    "mayer_multiple": 0.746,
+    "ma200_slope_90d": 0.0199,
+    "ma_200w_multiple": 0.77,
+    "drawdown_from_ath": -0.575,
+    "rsi_weekly": 34.1,
+    "active_addr_ratio": 1.089,
+    "puell_multiple": 0.744,
+    "fear_greed": 6.0,
+    "funding_z": 1.69,
+    "vol_percentile": 0.88,
+    "bollinger_width": 0.2115,
+    "btc_dominance": 55.3,
+    "ma_cross": -0.0043,
+    "roc_90d": -0.3357,
+    "breadth_90d": 0.744,
+    "ssr": 4.23,
+    "pi_cycle_gap": -0.4865,
+    "open_interest_usd": 6255336159.1468,
+    "long_short_ratio": 4.2083,
+    "dvol": 74.75,
+    "us_10y_yield": 5.0759997,
+    "vix": 18.46,
+    "fed_funds_rate": 3.63,
+    "etf_daily_net_flow_usd": -487067411.5,
+    "etf_cum_net_flow_usd": 57351128200.823,
+    "public_company_btc_treasury": 1241280.0,
+    "next_fomc_meeting": "2026-12-08"
+  },
+  "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nCRYPTO MARKET STATE — 4 December 2026\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n  ▍ BEARISH (Down 34% in a month after a quantum\n    security scare)\n    Momentum weakening · Sentiment: Extreme Fear\n    Phase: transition phase\n    Long-term trend: flat\n    Signal confidence: HIGH\n\n  ➔ BUDGET ACTION: CUT / defend tightly with a stop-loss\n    Keep acquisition running but defend it\n    tightly: the headline is BEARISH with high\n    confidence, Bitcoin is about 34% lower than a\n    month ago and near $53,027 after a quantum\n    security scare, fear is at 6 out of 100, and\n    the Rally watch drop window opened on 3\n    December. The Fed meets on 8-9 December with a\n    rate rise widely expected. Hold promotions,\n    put every acquisition campaign on a 30-day\n    return stop-loss and pause the ones that miss\n    it, trim spend aimed at active traders (they\n    tend to leave before conditions improve), and\n    move messaging toward safety, stablecoins and\n    education. Keep a reserve rather than cutting\n    to zero; step acquisition back up only once\n    price closes above the 200-week average\n    ($68,867) and then the 200-day average\n    ($71,068). This is a budget posture, not\n    trading advice.\n\n  Why:\n  • Down about 34% over 30 days and about 11.5%\n    over the last 7 days.\n  • Price is about 25% under its 50-day average,\n    44 days in a row.\n  • Fear & Greed is 6 (extreme fear) after an NSA-\n    triggered quantum security scare.\n  • The Fed meets on 8-9 December, with a rate\n    rise priced as near-certain.\n\n  Changed today: —\n  Watch:\n    Fear is at 6 out of 100, yet bets on a rise\n    made with borrowed money still outnumber bets\n    on a fall about four to one, so another slip\n    could force many of them closed. A close above\n    $55,250 and then $64,717 would be the first\n    sign the fall is easing; a close below $52,853\n    (the 30-day low) would deepen it.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
+  "disclaimer": "All indicators are trailing (they describe what already happened), not forecasts. This is a decision aid for budget posture, not a trading signal. Built on ~2.9 market cycles — treat it as direction, not a precise number.",
+  "search_findings": {
+    "social_volume": null,
+    "liquidation_24h_usd": {
+      "value": 2424000000,
+      "source_name": "PANews (citing CoinGlass)",
+      "source_url": "https://www.panews.io/articles/01a23c86-dbb9-775a-b362-7b1af56d41d5",
+      "as_of": "2026-12-03",
+      "note": "Bets on a rise were $2.054B of it; BTC $1.528B."
+    },
+    "exchange_netflow_7d_btc": {
+      "value": 20505,
+      "source_name": "BigGo Finance",
+      "source_url": "https://finance.biggo.com/news/c83b6b0c-8024-4703-8089-504224444fd5",
+      "as_of": "2026-12-03",
+      "note": "Exchange balances rose about 20,505 BTC in the week to 3 December."
+    },
+    "onchain_volume_usd": null,
+    "whale_supply_pct": null,
+    "sth_cost_basis_usd": {
+      "value": 72728,
+      "source_name": "Archynewsy (citing Glassnode)",
+      "source_url": "https://www.archynewsy.com/bitcoin-above-large-holder-cost-basis-below-short-term-break-even/",
+      "as_of": "2026-11-23",
+      "note": "Older reading; price now far below it."
+    },
+    "lth_sth_supply_ratio": null,
+    "headlines": [
+      {
+        "title": "Live updates: Bitcoin pulls off worst levels as Bitcoin Core developers promise imminent quantum fix",
+        "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+        "source": "CoinDesk",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Coinbase CEO declares Code Red: What you need to know about the NSA warning and Bitcoin",
+        "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/",
+        "source": "Fortune",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Post-quantum encryption push hits cyber pros already facing AI attacks",
+        "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+        "source": "CNBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+        "url": "https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+        "source": "The Block",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "narratives": {
+    "as_of": "2026-12-04",
+    "items": [
+      {
+        "theme": "Quantum-safe coins jump while Bitcoin falls",
+        "why": "While the quantum-computing scare pulled Bitcoin down, coins that market themselves as already quantum-resistant rose sharply on 3 December (PANews). Algorand says quantum-safe signatures have been live on its network since 2022, and Zcash developers say a quantum-resistant signature upgrade is weeks away (PANews, citing CoinDesk).",
+        "tokens": [
+          {
+            "symbol": "QRL",
+            "change_24h_pct": 49.0
+          },
+          {
+            "symbol": "STRK",
+            "change_24h_pct": 36.2
+          },
+          {
+            "symbol": "ZEC",
+            "change_24h_pct": 22.2
+          },
+          {
+            "symbol": "ALGO",
+            "change_24h_pct": 21.2
+          }
+        ],
+        "marketing_angle": "Strong education topic: what 'quantum-resistant' means and why some networks say they are ready, without presenting any coin as a safe haven.",
+        "sources": [
+          {
+            "title": "Anti-Quantum Cryptography Concept Tokens Rally; STRK Up 44.4%, QTC Up 127.5%",
+            "url": "https://www.panews.io/articles/01a23c78-1e00-7729-9c5e-012f9721ec18"
+          },
+          {
+            "title": "Algorand: Over 6 Million Post-Quantum Transactions Processed",
+            "url": "https://www.panews.io/articles/01a23c6b-9b52-749c-8bd7-17f7f01185bc"
+          },
+          {
+            "title": "Zcash Plans Quantum-Resistant Signature Upgrade Within Weeks; Hardware Wallet Signing Takes About 24 Seconds",
+            "url": "https://www.panews.io/articles/01a23d7b-a585-7767-9874-31ae4f5ae589"
+          }
+        ]
+      },
+      {
+        "theme": "Big networks publish quantum-safety plans",
+        "why": "Within a day of the NSA warning, BNB Chain, Sui, Polygon and Circle (for USDC) each set out how they will move to quantum-safe signatures, with test versions due in weeks to months (PANews). Their prices did not react in one direction, so the reports give no clear market effect.",
+        "tokens": [
+          {
+            "symbol": "SUI",
+            "change_24h_pct": -0.8
+          },
+          {
+            "symbol": "POL",
+            "change_24h_pct": -7.6
+          }
+        ],
+        "marketing_angle": "Reassurance content for existing users: the industry is upgrading on a timeline, and stablecoins like USDC are part of it.",
+        "sources": [
+          {
+            "title": "BNB Chain Releases Post-Quantum Security Roadmap, First Features Expected on Testnet Within 4 to 8 Weeks",
+            "url": "https://www.panews.io/articles/01a23c4c-f62c-72dc-82b9-74ee5c9f786c"
+          },
+          {
+            "title": "Sui to Launch NIST Post-Quantum Signature Scheme ML-DSA-65 on Mainnet in Coming Months",
+            "url": "https://www.panews.io/articles/01a23e62-8d1c-7509-8d22-434f1cf0b91d"
+          },
+          {
+            "title": "Circle Prepares Post-Quantum Upgrade for USDC and CCTP; Arc Mainnet Now Supports Post-Quantum Signature Verification",
+            "url": "https://www.panews.io/articles/01a23e8c-40f2-7793-b25f-afb045d69d03"
+          }
+        ]
+      },
+      {
+        "theme": "More hacks and a shutdown at smaller projects",
+        "why": "Hydration said about $2.23 million was taken in an attack, Klever said a foundation wallet key was stolen and about 67.76 million KLV sold, and Solana exchange DefiTuna said it will shut down after an earlier hack, asking users to withdraw by 31 December (all PANews).",
+        "tokens": [],
+        "marketing_angle": "Keep safety content front and centre: how to spot a project in trouble and why withdrawal deadlines matter.",
+        "sources": [
+          {
+            "title": "Hydration discloses attack, roughly $2.23 million lost",
+            "url": "https://www.panews.io/articles/01a23b18-8b98-7358-8ef0-878bb2f26189"
+          },
+          {
+            "title": "Klever Blockchain Discloses Security Incident: Foundation Operational Wallet's Private Key Stolen, About 67.76 Million KLV Moved Out and Sold",
+            "url": "https://www.panews.io/articles/01a23b8e-9528-7505-8334-363f9ca079c3"
+          },
+          {
+            "title": "Solana ecosystem DEX DefiTuna announces shutdown, requires users to withdraw funds by Dec 31",
+            "url": "https://www.panews.io/articles/01a23e6e-e392-7486-9e7f-5e6f29e5186b"
+          }
+        ]
+      }
+    ],
+    "new_listings": {
+      "count": 10,
+      "scope": "The first 10 assets on Reku's New Listings tab (reku.id/markets), in the order shown there, from X search and PANews over the last 7 days.",
+      "items": [
+        {
+          "symbol": "ANTB",
+          "name": "Anthropic",
+          "tag": "Record high",
+          "tone": "up",
+          "date": "2026-12-03",
+          "update": "Anthropic's listed stock reached a record near $120 on 3 December, up about 62% from its 25 November low, according to Coin Bureau and The Kobeissi Letter on X. Anthropic was among eight tech firms backing the US call to move to quantum-safe encryption, and the FT reported its findings did not break RSA-2048 encryption (Watcher.Guru on X).",
+          "change_24h_pct": 11.1,
+          "change_7d_pct": 47.7,
+          "sources": [
+            {
+              "title": "@coinbureau: Anthropic record high (3 Dec)",
+              "url": "https://x.com/coinbureau/status/2128499674458046773"
+            },
+            {
+              "title": "@AnthropicAI: joint post-quantum statement (3 Dec)",
+              "url": "https://x.com/AnthropicAI/status/2128328091781226844"
+            },
+            {
+              "title": "@WatcherGuru: FT on RSA-2048 (3 Dec)",
+              "url": "https://x.com/WatcherGuru/status/2128583383538155956"
+            }
+          ]
+        },
+        {
+          "symbol": "CLEAR",
+          "name": "Clearpool",
+          "tag": "Exchange listing",
+          "tone": "up",
+          "date": "2026-12-03",
+          "update": "The project says Upbit will swap CPOOL to CLEAR one-for-one, with CPOOL trading closing on 9 December, and that CLEAR is now trading on Bitvavo. XRP Ledger lending, which Clearpool plans to use, had been reported for 11 December (CoinDesk), but the ledger's operators said a final check found issues to fix first, and Clearpool says it supports getting it right before launch.",
+          "change_24h_pct": -9.5,
+          "change_7d_pct": -17.6,
+          "sources": [
+            {
+              "title": "@ClearpoolFin: Upbit CPOOL to CLEAR swap (3 Dec)",
+              "url": "https://x.com/ClearpoolFin/status/2128348816671912232"
+            },
+            {
+              "title": "@ClearpoolFin: live on Bitvavo (1 Dec)",
+              "url": "https://x.com/ClearpoolFin/status/2127762390033084684"
+            },
+            {
+              "title": "@XRPLOperations: XRP Ledger lending update (1 Dec)",
+              "url": "https://x.com/XRPLOperations/status/2127809412936925343"
+            }
+          ]
+        },
+        {
+          "symbol": "PONS",
+          "name": "Pons",
+          "tag": "Product update",
+          "tone": "mid",
+          "date": "2026-12-01",
+          "update": "The project says Pons v3 is live, letting new token launches go straight to locked trading pools without the earlier pricing curve, and it highlighted projects built with it on Robinhood Chain. The token is about 26% higher over 7 days but 12% lower over 24 hours; one X analyst notes its daily revenue has not changed.",
+          "change_24h_pct": -12.0,
+          "change_7d_pct": 25.7,
+          "sources": [
+            {
+              "title": "@ponsdotfamily: Pons v3 live (1 Dec)",
+              "url": "https://x.com/ponsdotfamily/status/2127908268760510515"
+            },
+            {
+              "title": "@jussy_world: PONS weekly move vs revenue (2 Dec)",
+              "url": "https://x.com/jussy_world/status/2128118423343485302"
+            }
+          ]
+        },
+        {
+          "symbol": "SPCXB",
+          "name": "SpaceX",
+          "tag": "Merger reports",
+          "tone": "mid",
+          "date": "2026-12-03",
+          "update": "CNBC reported, citing sources, that Tesla and SpaceX aim to announce a merger by Christmas, while Tesla said no deal has been reached (PolymarketMoney on X). Nothing is confirmed.",
+          "change_24h_pct": 0.2,
+          "change_7d_pct": 7.6,
+          "sources": [
+            {
+              "title": "@CNBC: Tesla and SpaceX merger timing (3 Dec)",
+              "url": "https://x.com/CNBC/status/2128573463627526316"
+            },
+            {
+              "title": "@PolymarketMoney: Tesla says no deal reached (3 Dec)",
+              "url": "https://x.com/PolymarketMoney/status/2128606451199578236"
+            }
+          ]
+        },
+        {
+          "symbol": "COTI",
+          "name": "COTI",
+          "tag": "Product update",
+          "tone": "mid",
+          "date": "2026-11-30",
+          "update": "The project says its privacy feature is moving to version 0.2 on new infrastructure and the first version on Avalanche is being retired. After the quantum news, an app built on COTI checked its public code and says the network is not quantum-resistant yet.",
+          "change_24h_pct": -6.2,
+          "change_7d_pct": -11.7,
+          "sources": [
+            {
+              "title": "@COTInetwork: Privacy-on-Demand v0.2 (30 Nov)",
+              "url": "https://x.com/COTInetwork/status/2127383011675291744"
+            },
+            {
+              "title": "@CipherAppStore: is COTI quantum resistant (3 Dec)",
+              "url": "https://x.com/CipherAppStore/status/2128546087778570462"
+            }
+          ]
+        },
+        {
+          "symbol": "NAORIS",
+          "name": "NaoX Protocol",
+          "tag": "Quantum theme",
+          "tone": "mid",
+          "date": "2026-12-02",
+          "update": "The project says this week's push for quantum-safe encryption matches what it is building, and many promotional X posts tie it to the quantum story. The token rose about 12% in 24 hours; no source gives another reason.",
+          "change_24h_pct": 11.6,
+          "change_7d_pct": 10.9,
+          "sources": [
+            {
+              "title": "@NaoXprotocol: quantum push (2 Dec)",
+              "url": "https://x.com/NaoXprotocol/status/2128225527399944344"
+            }
+          ]
+        },
+        {
+          "symbol": "MARSCOIN",
+          "name": "MarsCoin",
+          "tag": "Large move, no stated reason",
+          "tone": "mid",
+          "date": "2026-12-03",
+          "update": "Down about 20% in 24 hours after a 34% rise over 7 days; X posts are price promotion only and no report gives a reason for either move.",
+          "change_24h_pct": -20.5,
+          "change_7d_pct": 34.1,
+          "sources": []
+        }
+      ],
+      "also": [],
+      "quiet": [
+        {
+          "symbol": "IRYS",
+          "text": "Only traders' chart posts; the project's last post was a Thanksgiving message on 26 November. Down about 17% over 7 days with no stated reason.",
+          "url": "https://x.com/irys_xyz/status/2126013546689593688"
+        },
+        {
+          "symbol": "GTC",
+          "text": "No Gitcoin news this week; X mentions are only old-airdrop nostalgia posts."
+        },
+        {
+          "symbol": "DODO",
+          "text": "Only traders' price-call posts, no project news in the last 7 days."
+        }
+      ]
+    },
+    "top_coins": {
+      "as_of": "2026-12-04",
+      "scope": "The ten largest cryptocurrencies by market cap (CoinGecko), without stablecoins and wrapped or staked copies; notes only where an X post or PANews report from the last 3 days says something specific.",
+      "items": [
+        {
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "rank": 1,
+          "price_usd": 52954,
+          "change_24h_pct": -10.7,
+          "change_7d_pct": -12.7,
+          "tag": "Quantum security scare",
+          "tone": "down",
+          "date": "2026-12-03",
+          "note": "Bitcoin fell after a US NSA warning on quantum-safe encryption; Coinbase declared a 'Code Red' to speed up protections (CoinDesk on X), and Bitcoin developers target January 2027 for quantum-safety proposals (Tree News on X). Watcher.Guru reports many very old wallets became active after the warning.",
+          "sources": [
+            {
+              "title": "@CoinDesk: Coinbase Code Red (3 Dec)",
+              "url": "https://x.com/CoinDesk/status/2128551495322730694"
+            },
+            {
+              "title": "@TreeNewsFeed: January 2027 proposals (3 Dec)",
+              "url": "https://x.com/TreeNewsFeed/status/2128599993187545204"
+            },
+            {
+              "title": "@WatcherGuru: old wallets active (3 Dec)",
+              "url": "https://x.com/WatcherGuru/status/2128549118410658115"
+            }
+          ]
+        },
+        {
+          "symbol": "ETH",
+          "name": "Ethereum",
+          "rank": 2,
+          "price_usd": 1610.67,
+          "change_24h_pct": -3.0,
+          "change_7d_pct": -4.6,
+          "tag": "Quantum-safety plan",
+          "tone": "mid",
+          "date": "2026-12-02",
+          "note": "The Ethereum Foundation says it is putting its full weight behind making Ethereum quantum-secure before the end of 2027, according to Cointelegraph on X.",
+          "sources": [
+            {
+              "title": "@Cointelegraph: Ethereum post-quantum by 2027 (2 Dec)",
+              "url": "https://x.com/Cointelegraph/status/2128214029701197937"
+            }
+          ]
+        },
+        {
+          "symbol": "BNB",
+          "name": "BNB",
+          "rank": 4,
+          "price_usd": 521.28,
+          "change_24h_pct": -7.2,
+          "change_7d_pct": -6.0,
+          "tag": "Quantum-safety plan",
+          "tone": "mid",
+          "date": "2026-12-03",
+          "note": "BNB Chain published a four-step quantum-safety plan (BEP-713) with a first test version due in 4-8 weeks, the project says; CZ said there is no need to panic but a lot of work to do (PANews).",
+          "sources": [
+            {
+              "title": "BNB Chain Releases Post-Quantum Security Roadmap",
+              "url": "https://www.panews.io/articles/01a23c4c-f62c-72dc-82b9-74ee5c9f786c"
+            },
+            {
+              "title": "@cz_binance: no need to panic (3 Dec)",
+              "url": "https://x.com/cz_binance/status/2128499619986657387"
+            }
+          ]
+        },
+        {
+          "symbol": "XRP",
+          "name": "XRP",
+          "rank": 6,
+          "price_usd": 0.863832,
+          "change_24h_pct": -7.1,
+          "change_7d_pct": -8.6,
+          "tag": "Quantum-safety plan",
+          "tone": "mid",
+          "date": "2026-12-04",
+          "note": "Ripple's CEO says the quantum threat is real and Ripple is speeding up plans to make XRP quantum-resistant in 2027 (Watcher.Guru on X); XRP Ledger developers began a test drill moving network keys to quantum-safe cryptography (BSC News on X).",
+          "sources": [
+            {
+              "title": "@WatcherGuru: Ripple quantum plan (4 Dec)",
+              "url": "https://x.com/WatcherGuru/status/2128643886528729253"
+            },
+            {
+              "title": "@BSCNews: XRPL key drill (3 Dec)",
+              "url": "https://x.com/BSCNews/status/2128571222825013280"
+            }
+          ]
+        },
+        {
+          "symbol": "SOL",
+          "name": "Solana",
+          "rank": 7,
+          "price_usd": 69.16,
+          "change_24h_pct": -2.6,
+          "change_7d_pct": -2.6,
+          "tag": "Quantum-safety plan",
+          "tone": "mid",
+          "date": "2026-12-03",
+          "note": "Solana says its developers will bring quantum-safe protection for assets to the main network by 31 March 2027, adding that assets are safe today against known attacks.",
+          "sources": [
+            {
+              "title": "@solana: post-quantum by March 2027 (3 Dec)",
+              "url": "https://x.com/solana/status/2128392754850054634"
+            }
+          ]
+        },
+        {
+          "symbol": "TRX",
+          "name": "TRON",
+          "rank": 9,
+          "price_usd": 0.282295,
+          "change_24h_pct": -3.1,
+          "change_7d_pct": -7.0
+        },
+        {
+          "symbol": "ZEC",
+          "name": "Zcash",
+          "rank": 10,
+          "price_usd": 945.22,
+          "change_24h_pct": 22.1,
+          "change_7d_pct": 39.0,
+          "tag": "Quantum-safety upgrade",
+          "tone": "up",
+          "date": "2026-12-03",
+          "note": "Zcash developers unveiled Bonsai, a quantum-resistant signature system they aim to ship within weeks (CoinDesk on X); Polymarket on X links the 23% rise to it, and US Zcash funds took in $11.84 million on 3 December (PANews).",
+          "sources": [
+            {
+              "title": "@CoinDesk: Zcash Bonsai (3 Dec)",
+              "url": "https://x.com/CoinDesk/status/2128486301661794428"
+            },
+            {
+              "title": "US Spot ZEC ETFs Record $11.84 Million in Single-Day Total Net Inflows",
+              "url": "https://www.panews.io/articles/01a23e7b-e592-7445-95ca-41f3e281d78b"
+            }
+          ]
+        },
+        {
+          "symbol": "HYPE",
+          "name": "Hyperliquid",
+          "rank": 11,
+          "price_usd": 65.3,
+          "change_24h_pct": 2.3,
+          "change_7d_pct": 4.7,
+          "tag": "Fund filing",
+          "tone": "up",
+          "date": "2026-12-01",
+          "note": "Fidelity filed to register a Hyperliquid (HYPE) fund in Delaware, according to Watcher.Guru on X.",
+          "sources": [
+            {
+              "title": "@WatcherGuru: Fidelity HYPE fund filing (1 Dec)",
+              "url": "https://x.com/WatcherGuru/status/2127770048714682600"
+            }
+          ]
+        },
+        {
+          "symbol": "DOGE",
+          "name": "Dogecoin",
+          "rank": 12,
+          "price_usd": 0.057015,
+          "change_24h_pct": -1.6,
+          "change_7d_pct": 1.1,
+          "tag": "Quantum-safety upgrade",
+          "tone": "mid",
+          "date": "2026-12-03",
+          "note": "A Dogecoin Foundation engineer says the first phase of quantum-safe signatures is live on the Dogecoin main network, with no change to the network rules.",
+          "sources": [
+            {
+              "title": "@EdTubbs: phase 1 post-quantum live (3 Dec)",
+              "url": "https://x.com/EdTubbs/status/2128511273000464408"
+            }
+          ]
+        },
+        {
+          "symbol": "LEO",
+          "name": "LEO Token",
+          "rank": 13,
+          "price_usd": 9.19,
+          "change_24h_pct": -1.3,
+          "change_7d_pct": 1.1
+        }
+      ]
+    }
+  },
+  "news_impact": {
+    "as_of": "2026-12-04",
+    "items": [
+      {
+        "headline": "Cloudflare Moves Up Full Post-Quantum Cryptography Target from 2029 to 2027",
+        "source": "PANews",
+        "url": "https://www.panews.io/articles/01a23c11-bcc7-72ec-a8bd-5007c60171d1",
+        "horizon": "short",
+        "direction": "negative",
+        "size": "major",
+        "why": "After a US NSA warning, Cloudflare's CEO said the type of encryption Bitcoin uses should be assumed affected by faster quantum progress, which shook trust in Bitcoin's security (CoinDesk, Fortune)."
+      },
+      {
+        "headline": "Hydration discloses attack, roughly $2.23 million lost",
+        "source": "PANews",
+        "url": "https://www.panews.io/articles/01a23b18-8b98-7358-8ef0-878bb2f26189",
+        "horizon": "short",
+        "direction": "negative",
+        "size": "minor",
+        "why": "Another protocol hack, a day after Klever said a foundation wallet key was stolen (PANews), adds to safety worries across smaller networks."
+      },
+      {
+        "headline": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+        "source": "The Block",
+        "url": "https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+        "horizon": "medium",
+        "direction": "negative",
+        "size": "moderate",
+        "why": "The Block reports markets pricing a near-certain Fed rate rise at the 8-9 December meeting, with November inflation data due on 10 December, which keeps money costlier for weeks."
+      },
+      {
+        "headline": "Bitcoin Developers Plan to Submit Post-Quantum Signature Scheme Around January 2027",
+        "source": "PANews",
+        "url": "https://www.panews.io/articles/01a23dd4-b7b7-72b5-8983-5b9b0266c6ad",
+        "horizon": "medium",
+        "direction": "positive",
+        "size": "minor",
+        "why": "A concrete date for Bitcoin's own quantum-safety proposal gives a direct answer to this week's security worry."
+      },
+      {
+        "headline": "SEC Chair: Plans to Advance Broader Rulemaking on Tokenized Securities Within Months",
+        "source": "PANews",
+        "url": "https://www.panews.io/articles/01a23c82-ddc4-773f-b69b-3246256aa015",
+        "horizon": "medium",
+        "direction": "positive",
+        "size": "minor",
+        "why": "The US securities regulator calling on-chain finance rules a top priority points to clearer rules for tokenized assets in the coming months."
+      }
+    ],
+    "summary": {
+      "short": "A quantum-computing security scare, sparked by an NSA warning and Cloudflare's CEO, hit trust in Bitcoin hard, with smaller hacks adding to it.",
+      "medium": "A near-certain Fed rate rise next week weighs more than the positive steps: Bitcoin's own quantum-safety plan and planned US rules for tokenized assets.",
+      "long": ""
+    },
+    "impact": {
+      "short": -1.0,
+      "medium": 0.0,
+      "long": 0.0
+    },
+    "cap": 0.1
+  },
+  "scores_base": {
+    "trend": -0.092,
+    "momentum": -0.365,
+    "sentiment": -0.325
+  },
+  "conviction_base": 74,
+  "news_adjustment": {
+    "sentiment": -0.1,
+    "momentum": 0.0,
+    "trend": 0.0
+  },
+  "news_flag": null,
+  "seo_competitors": {
+    "as_of": "2026-12-04",
+    "window": "Pintu news RSS (65 posts, 2-3 Dec 2026), Indodax Academy via its sitemap (74 posts, 27 Nov-3 Dec 2026) and Pluang's crypto news list (60 items dated 4 Dec 2026).",
+    "summary": "Pluang and Indodax are covering the quantum-computing security scare almost hour by hour, alongside Bitcoin's fall to a two-year low and December outlook pieces. Pintu's feed is mostly daily templated gold and currency pages, with a few crypto pieces on the US jobs report, Warren Buffett's lessons and 'the next Solana'.",
+    "competitors": [
+      {
+        "name": "Indodax",
+        "posts": 74,
+        "focus": "December outlook pieces for Bitcoin, Ethereum and XRP, the quantum-computing and AI security story, Warren Buffett's legacy and many XRP updates.",
+        "examples": [
+          {
+            "title": "AI Anthropic Disebut Ancam Kriptografi, Cloudflare Justru Membantah",
+            "url": "https://indodax.com/academy/ai-anthropic-ancaman-kriptografi-cloudflare-brt/",
+            "date": "2026-12-01"
+          },
+          {
+            "title": "Bagaimana Arah Harga Bitcoin (BTC) di Bulan Desember 2026?",
+            "url": "https://indodax.com/academy/harga-bitcoin-desember-2026-brt/",
+            "date": "2026-12-02"
+          },
+          {
+            "title": "Warren Buffett Meninggal Dunia, Ini 10 Warisan Nasihat Investasinya",
+            "url": "https://indodax.com/academy/warren-buffett-meninggal-nasihat-investasi-brt/",
+            "date": "2026-12-02"
+          }
+        ]
+      },
+      {
+        "name": "Pintu",
+        "posts": 65,
+        "focus": "Daily gold-price and exchange-rate pages, plus a few crypto pieces on the US jobs report, Warren Buffett's lessons for crypto and the rupiah's record low.",
+        "examples": [
+          {
+            "title": "Dampak Data NFP ke Crypto: 3 Skenario Rilis Tenaga Kerja AS 4 Desember 2026",
+            "url": "https://pintu.co.id/news/306100-dampak-data-nfp-crypto",
+            "date": "2026-12-03"
+          },
+          {
+            "title": "Strategi Investasi Warren Buffett untuk Bitcoin dan Altcoin",
+            "url": "https://pintu.co.id/academy/post/strategi-investasi-warren-buffett-crypto",
+            "date": "2026-12-03"
+          },
+          {
+            "title": "Rupiah Cetak Rekor Terlemah Sepanjang Sejarah, Tembus Rp18.400 per Dolar AS: Ini 3 Pemicunya",
+            "url": "https://pintu.co.id/news/306102-rupiah-rekor-terlemah-sepanjang-sejarah-tembus-rp18400-pemicu-desember-2026",
+            "date": "2026-12-03"
+          }
+        ]
+      },
+      {
+        "name": "Pluang",
+        "posts": 60,
+        "focus": "Short same-day news, dominated by the quantum-safety story (NSA warning, Coinbase, Binance, Bitcoin and other networks' upgrade plans) and Bitcoin's sharp fall.",
+        "examples": [
+          {
+            "title": "bitcoin turun 13 persen saat volume binance capai tertinggi di pasar bear",
+            "url": "https://pluang.com/news-feed/bitcoin-turun-13-persen-saat-volume-binance-capai-tertinggi-di-pasar-bear",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "binance sebut bitcoin aman dari komputer kuantum saat ini",
+            "url": "https://pluang.com/news-feed/binance-sebut-bitcoin-aman-dari-komputer-kuantum-saat-ini",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "pengembang bitcoin percepat pertahanan kuantum 2027",
+            "url": "https://pluang.com/news-feed/pengembang-bitcoin-percepat-pertahanan-kuantum-2027",
+            "date": "2026-12-04"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "topic": "Is Bitcoin safe from quantum computers?",
+        "covered_by": [
+          "Indodax",
+          "Pluang"
+        ],
+        "priority": "High",
+        "angle": "The NSA warning, Coinbase's and Binance's 'no immediate threat' statements and each network's upgrade plan, e.g. Pluang's 'binance sebut bitcoin aman dari komputer kuantum saat ini' and Indodax's 'AI Anthropic Disebut Ancam Kriptografi, Cloudflare Justru Membantah'.",
+        "action": "Publish a plain 'Is my Bitcoin safe from quantum computers?' explainer with the real timeline (Bitcoin developers aim for a proposal around January 2027); likely to draw searches because the scare drove this week's fall. Check against Reku's pages."
+      },
+      {
+        "topic": "Why Bitcoin fell to a two-year low",
+        "covered_by": [
+          "Indodax",
+          "Pluang"
+        ],
+        "priority": "High",
+        "angle": "Same-day drop coverage and month-ahead pieces, e.g. Pluang's 'bitcoin turun 13 persen saat volume binance capai tertinggi di pasar bear' and Indodax's 'Bitcoin Alami November Terburuk Sejak 2018, Ini 3 Sentimen Penentu Desember'.",
+        "action": "Refresh the 'why is Bitcoin down today' page with the quantum scare, the Fed meeting on 8-9 December and the reference levels $52,853 and $55,250, with no forecast; likely to draw searches because the price fell about 10% in a day. Check against Reku's pages."
+      },
+      {
+        "topic": "US jobs data, the Fed and the rupiah",
+        "covered_by": [
+          "Indodax",
+          "Pintu"
+        ],
+        "priority": "High",
+        "angle": "Scheduled US data and its effect on crypto, e.g. Pintu's 'Dampak Data NFP ke Crypto: 3 Skenario Rilis Tenaga Kerja AS 4 Desember 2026' and 'Rupiah Cetak Rekor Terlemah Sepanjang Sejarah'.",
+        "action": "Publish a 'Fed week: key dates for crypto' page (US jobs report 4 December, Fed decision 8-9 December, inflation data 10 December); likely to draw searches because these dates are close and widely covered. Check against Reku's pages."
+      },
+      {
+        "topic": "Warren Buffett's investing lessons",
+        "covered_by": [
+          "Indodax",
+          "Pintu"
+        ],
+        "priority": "Medium",
+        "angle": "Tributes and lessons pieces, e.g. Indodax's 'Warren Buffett Meninggal Dunia, Ini 10 Warisan Nasihat Investasinya' and Pintu's 'Strategi Investasi Warren Buffett untuk Bitcoin dan Altcoin'.",
+        "action": "Write an evergreen 'long-term investing habits' explainer for beginners; likely to draw searches because his death is drawing wide interest. Check against Reku's pages."
+      },
+      {
+        "topic": "XRP news and plans",
+        "covered_by": [
+          "Indodax",
+          "Pluang"
+        ],
+        "priority": "Medium",
+        "angle": "Ripple's quantum-safety target and XRP use cases, e.g. Pluang's 'ripple percepat target ketahanan kuantum xrp ledger ke 2027' and Indodax's 'XRP Naik Kelas di Jepang, Kini Bisa Jadi Jaminan Pinjaman Yen'.",
+        "action": "Refresh the 'what is XRP' page with Ripple's 2027 quantum-safety target; likely to draw searches because both competitors cover XRP almost daily. Check against Reku's pages."
+      }
+    ],
+    "patterns": [
+      "Pintu publishes dozens of near-identical daily pages for gold prices and exchange rates (most of its 65 posts in two days), a template aimed at 'today's price' searches.",
+      "Pluang turned the quantum story into many short same-day items (NSA, Coinbase, Binance, Bitcoin, Ethereum, Ripple, Sui, Cardano, Stacks), covering each network's answer separately."
+    ]
+  },
+  "marketing_segments": {
+    "as_of": "2026-12-04",
+    "social": {
+      "stance": "Hold",
+      "strategy": "Keep posting steady and calm, with no hype or offers: Bitcoin is about 11.5% lower over 7 days after a quantum-computing security scare, and fear is at 6 out of 100. Lead with clear safety answers and plain explainers.",
+      "actions": [
+        {
+          "what": "Post a calm 'is my Bitcoin safe?' explainer",
+          "detail": "Summarise the NSA warning and Cloudflare's comments, and quote Coinbase and Bitcoin developers saying there is no immediate threat and a quantum-safety proposal is planned around January 2027 (PANews, CoinDesk)."
+        },
+        {
+          "what": "Keep one daily market recap",
+          "detail": "State plainly that Bitcoin is near $53,027, about 34% lower than a month ago, and name this week's markers: $55,250 above and $52,853 below."
+        },
+        {
+          "what": "Explain 'quantum-resistant' networks",
+          "detail": "Coins like QRL, STRK, ZEC and ALGO rose 21-49% in a day on the quantum story (PANews, CoinGecko); explain the idea without presenting any coin as a safe haven."
+        },
+        {
+          "what": "Draft a Fed-week post",
+          "detail": "The Fed meets on 8-9 December with a rate rise priced as near-certain and inflation data on 10 December (The Block); prepare a 'what this means for crypto' post."
+        }
+      ]
+    },
+    "seo": {
+      "stance": "Prepare",
+      "strategy": "Publish quickly on the questions this week's fall raises: quantum safety, why Bitcoin dropped, and Fed-week dates. Pluang and Indodax are covering the quantum story heavily.",
+      "actions": [
+        {
+          "what": "Publish 'Is Bitcoin safe from quantum computers?'",
+          "detail": "Likely to draw searches because the scare drove a 10% one-day fall and Pluang and Indodax cover it constantly; include the January 2027 proposal date. Check against Reku's pages."
+        },
+        {
+          "what": "Refresh 'why is Bitcoin down today'",
+          "detail": "Likely to draw searches because Bitcoin hit a more-than-two-year low; add the quantum scare, the Fed dates and the levels $52,853 and $55,250, with no forecast. Check against Reku's pages."
+        },
+        {
+          "what": "Add a 'Fed week key dates' page",
+          "detail": "Likely to draw searches because Pintu and Indodax are writing about US data; list the jobs report (4 December), Fed decision (8-9 December) and inflation data (10 December). Check against Reku's pages."
+        }
+      ]
+    },
+    "paid": {
+      "stance": "Reduce",
+      "strategy": "Defend spend tightly, in line with 'CUT / defend tightly with a stop-loss': the Rally watch drop window opened on 3 December and the headline is BEARISH with high confidence. Hold trader-focused spend and keep a reserve.",
+      "actions": [
+        {
+          "what": "Apply the 30-day return stop-loss",
+          "detail": "Pause any acquisition campaign that misses its 30-day return target; keep a reserve rather than cutting to zero."
+        },
+        {
+          "what": "Hold active-trader spend",
+          "detail": "During a drop window, active traders tend to pull back; shift the remaining share toward safety and stablecoin messages for new users."
+        },
+        {
+          "what": "Keep rally creatives ready, not live",
+          "detail": "Only a close above $64,717 would open a rally window; until then keep creatives prepared but paused."
+        }
+      ]
+    },
+    "crm": {
+      "stance": "Reduce",
+      "strategy": "Reassure existing users and avoid any promotional pressure: the drop window is open, and past drops were followed by fewer sign-ups and first deposits for two to four weeks.",
+      "actions": [
+        {
+          "what": "Send a security reassurance message",
+          "detail": "Email and in-app note to holders explaining the quantum news in plain words, citing Coinbase's and Bitcoin developers' statements that there is no immediate threat."
+        },
+        {
+          "what": "Pause promotional pushes",
+          "detail": "Keep regular lifecycle messages but hold deposit or trading promotions until after the Fed meeting on 8-9 December."
+        },
+        {
+          "what": "Prepare the next onboarding journey",
+          "detail": "Draft the welcome and first-deposit journey now so it is ready if a rally window opens; new users tend to arrive two to four weeks after one."
+        }
+      ]
+    },
+    "research": {
+      "stance": "Monitor",
+      "strategy": "Tell teams the drop window is open, give them the week's levels and flag the Fed meeting as the next scheduled event.",
+      "actions": [
+        {
+          "what": "Share the Rally watch status",
+          "detail": "Drop window open since 3 December; a rally signal needs about $64,717, the drop line sits at $55,129."
+        },
+        {
+          "what": "Share this week's levels",
+          "detail": "Weekly zone $52,853 to $55,250; bigger levels are $68,867 (200-week average) above and $52,853 (30-day low) below."
+        },
+        {
+          "what": "Track the quantum story",
+          "detail": "Watch for Bitcoin developers' proposal (planned around January 2027) and any further official statements; the security worry is the new driver this week."
+        },
+        {
+          "what": "Flag Fed week",
+          "detail": "Fed decision on 8-9 December and US inflation data on 10 December could change today's read."
+        }
+      ]
+    }
+  }
+}
