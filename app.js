@@ -624,11 +624,11 @@ function renderNarratives(d) {
   const nl = d.narratives && d.narratives.new_listings;
   const tc = d.narratives && d.narratives.top_coins;
   const hod = d.narratives && d.narratives.headline_of_day;
-  if (!list.length && !(nl && nl.items && nl.items.length) && !(tc && tc.items && tc.items.length) && !(hod && hod.topic)) { panel.remove(); return; }
+  if (!list.length && !(nl && nl.items && nl.items.length) && !(tc && tc.items && tc.items.length) && !(hod && (hod.topic || (hod.items && hod.items.length)))) { panel.remove(); return; }
   const box = document.getElementById("narratives");
   box.textContent = "";
   if (d.narratives.as_of) panel.querySelector(".kicker").textContent = `Narratives & altcoins · ${fmtDate(d.narratives.as_of)}`;
-  if (hod && hod.topic) renderHeadlineOfDay(box, hod);
+  if (hod && (hod.topic || (hod.items && hod.items.length))) renderHeadlineOfDay(box, hod);
   if (tc && tc.items && tc.items.length) renderTopCoins(box, tc);
   const themes = el("div", { class: "nl-wrap" });
   box.append(themes);
