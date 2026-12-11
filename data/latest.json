@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-11T00:42:56Z",
+  "updated_utc": "2026-12-11T06:29:43Z",
   "date": "2026-12-11",
-  "price_btc": 47112,
+  "price_btc": 46651,
   "regime": "Bear",
   "trend_regime": "Bear",
   "headline": "BEARISH",
-  "headline_tag": "Back under $48,000, down 36% in a month",
+  "headline_tag": "Under $47,000, down about 37% in a month",
   "direction": "weakening",
   "sentiment_band": "Extreme Fear",
   "sentiment_label": "Extreme Fear",
@@ -15,19 +15,19 @@
   "cycle_label": "downtrend well underway",
   "action": {
     "title": "CUT / defend tightly with a stop-loss",
-    "detail": "Cut back where campaigns are not paying off and defend the rest with a strict stop-loss. The headline is BEARISH with high confidence, the Rally watch drop window that opened on 3 December is still active, and the model now reads this as a downtrend well under way rather than a short panic, so the earlier 'prepare a scale-up' stance is replaced by tighter control: every acquisition campaign keeps its 30-day return stop-loss, spend aimed at active traders is trimmed first (they tend to drift away before conditions improve), and messaging leans toward stablecoins, safety and education for new users. Keep the rebound creatives on file, but only bring them back if price closes above $49,500 for a few days or a Rally watch signal fires (Bitcoin near $49,140 within the window). This is a budget posture, not trading advice."
+    "detail": "Cut back where campaigns are not paying off and defend the rest with a strict stop-loss. The headline is BEARISH with high confidence, the Rally watch drop window that opened on 3 December is still active, and the model now reads this as a downtrend well under way rather than a short panic, so the earlier 'prepare a scale-up' stance is replaced by tighter control: every acquisition campaign keeps its 30-day return stop-loss, spend aimed at active traders is trimmed first (they tend to drift away before conditions improve), and messaging leans toward stablecoins, safety and education for new users. Keep the rebound creatives on file, but only bring them back if price closes above $49,000 for a few days or a Rally watch signal fires (Bitcoin near $49,140 within the window). This is a budget posture, not trading advice."
   },
   "reasons": [
-    "Down about 36% over 30 days; back near $47,100 after a 6% one-day drop.",
-    "Price is about 28% under its 50-day average, 51 days in a row.",
-    "Fear & Greed is 5 out of 100; the model now reads a downtrend well under way.",
+    "Down about 37% over 30 days; near $46,650 today.",
+    "Price is about 29% under its 50-day average, 51 days in a row.",
+    "Fear & Greed is 5 out of 100; the model reads a downtrend well under way.",
     "Markets see about an 80% chance of another Fed rate rise in January (PANews)."
   ],
-  "watch": "Bitcoin is still about 3.5% higher than a week ago, but it gave back most of its latest bounce in one day as US stocks fell over 3%, so it sits close to the Rally watch line without crossing it. A close above $49,500 (with the rally line near $49,140) would be the first easing sign; a close below $44,750 and then $43,079 would deepen the fall.",
+  "watch": "Bitcoin is still about 2.5% higher than a week ago but sits below the Rally watch line, while fear is close to its lowest possible reading. A close above $49,000 (with the rally line near $49,140) would be the first easing sign; a close below $43,079 (the 30-day low) would deepen the fall.",
   "analysis": [
-    "Bottom line: the headline stays BEARISH with high confidence, and the budget action has tightened to cutting back and defending spend with a strict stop-loss. Short term, things are soft: Bitcoin slipped back to about $47,100, roughly 6% below yesterday, and has now spent 51 days in a row under its 50-day average, about 28% below it, while Fear & Greed sits at 5 out of 100. News is pulling this reading down: US stocks fell more than 3% across all three main indices yesterday, and researchers flagged a flaw in older Ledger wallet software that has already been used to take funds (both PANews). A normal week lately swings about $4,800, so a close above $49,500 (the top of a typical week's swing) would turn the week clearly up, a close below $44,750 (the bottom of a typical week's swing) would turn it down, and in between it stays choppy; $43,079 (the 30-day low) is the bigger floor. Calm safety messages matter more than offers until a few days hold above $49,500.",
-    "The next month leans clearly down: price is about 36% lower than a month ago, and the Rally watch drop window that opened on 3 December is still active. November US inflation came in at 3.7% as expected, and markets now put about an 80% chance on another Fed rate rise in January (PANews), which keeps money expensive for weeks. Bitcoin would have to win back $65,679 (the 50-day average) before the month can firm up, and only above $86,603 (the 90-day high) is there real room to climb. A Rally watch signal (Bitcoin near $49,140 within the window) would be the first real change; until then bigger campaigns stay on hold.",
-    "Long term, the picture is down: price is about 33% under its 200-day average and about 62% below its all-time high. News is lifting this reading a little: Coinbase says its stored Bitcoin will finish moving to quantum-safer wallets by 19 January, Galaxy counts at least 600,000 BTC already moved since the US security alert, and Nasdaq dated its blockchain-based stock trading platform for the second quarter of 2027 (all PANews). The recovery is only back on track while Bitcoin closes above $69,981 (the 200-day average); $68,278 (the 200-week average) is a floor price has already broken, and $124,753 (the all-time high) stays the far marker. The model now reads this as a downtrend well under way rather than a panic, which is why the posture shifted from preparing a scale-up to cutting back; looking after existing users stays the main use of budget."
+    "Bottom line: the headline stays BEARISH with high confidence, and the budget action stays at cutting back and defending spend with a strict stop-loss. Short term, things are soft: Bitcoin is near $46,650, a little lower than this morning, and has spent 51 days in a row under its 50-day average, now about 29% below it, while Fear & Greed sits at 5 out of 100. News is pulling this reading down: US stocks fell more than 3% across all three main indices yesterday, and researchers flagged a flaw in older Ledger wallet software that has already been used to take funds (both PANews). A normal week lately swings about $4,800, so a close above $49,000 (the top of a typical week's swing) would turn the week clearly up, a close below $43,079 (the 30-day low) would turn it down, and in between it stays choppy. Calm safety messages matter more than offers until a few days hold above $49,000.",
+    "The next month leans clearly down: price is about 37% lower than a month ago, and the Rally watch drop window that opened on 3 December is still active, even though Bitcoin is about 2.5% higher than a week ago. Markets now put about an 80% chance on another Fed rate rise in January after November inflation came in at 3.7% (PANews), which keeps money expensive for weeks. Bitcoin would have to win back $65,669 (the 50-day average) before the month can firm up, and only above $86,603 (the 90-day high) is there real room to climb. A Rally watch signal (Bitcoin near $49,140 within the window) would be the first real change; until then bigger campaigns stay on hold.",
+    "Long term, the picture is down: price is about 33% under its 200-day average and about 63% below its all-time high. News is lifting this reading a little: Coinbase says its stored Bitcoin will finish moving to quantum-safer wallets by 19 January, Galaxy counts at least 600,000 BTC already moved since the US security alert, and Nasdaq dated its blockchain-based stock trading platform for the second quarter of 2027 (all PANews). The recovery is only back on track while Bitcoin closes above $69,978 (the 200-day average); $68,604 (the 200-week average) is a floor price has already broken, and $124,753 (the all-time high) stays the far marker. Looking after existing users stays the main use of budget until price wins back those averages."
   ],
   "team_notes": {
     "marketing": "Cut back and defend: the headline is BEARISH, the Rally watch drop window is still open and the model now sees a longer downtrend, so trim trader-focused spend, keep every campaign on a strict stop-loss and lead with safety, stablecoin and education messages."
@@ -38,23 +38,23 @@
     "low_30d": 43079,
     "high_90d": 86603,
     "low_90d": 43079,
-    "ma_50": 65679,
-    "ma_200": 69981,
-    "ma_200w": 68278,
+    "ma_50": 65669,
+    "ma_200": 69978,
+    "ma_200w": 68604,
     "ath": 124753
   },
   "scenarios": {
-    "price": 47112,
+    "price": 46651,
     "up": {
-      "level": 65679,
+      "level": 65669,
       "name": "50-day average",
       "next": [
         {
-          "level": 68278,
+          "level": 68604,
           "name": "200-week average"
         },
         {
-          "level": 69981,
+          "level": 69978,
           "name": "200-day average"
         }
       ]
@@ -66,41 +66,36 @@
     },
     "range": [
       43079,
-      65679
+      65669
     ],
     "short": {
       "typical_week_swing": 4804,
-      "low": 44750,
-      "high": 49500,
+      "low": 43079,
+      "high": 49000,
       "up": {
-        "level": 49500,
+        "level": 49000,
         "name": "top of a typical week's swing",
         "next": [
           {
-            "level": 65679,
+            "level": 65669,
             "name": "50-day average"
           },
           {
-            "level": 68278,
+            "level": 68604,
             "name": "200-week average"
           }
         ]
       },
       "down": {
-        "level": 44750,
-        "name": "bottom of a typical week's swing",
-        "next": [
-          {
-            "level": 43079,
-            "name": "30-day low"
-          }
-        ]
+        "level": 43079,
+        "name": "30-day low",
+        "next": []
       }
     }
   },
   "rally_watch": {
     "state": "drop",
-    "ret_7d": 0.0354,
+    "ret_7d": 0.0253,
     "threshold": 0.08,
     "window_days": 14,
     "needs_up": 49140,
@@ -365,37 +360,37 @@
     }
   },
   "recent": {
-    "vs_ma50_pct": -0.2827,
+    "vs_ma50_pct": -0.2896,
     "days_below_ma50": 51,
-    "ret_30d": -0.363,
-    "from_high_30d": -0.3396
+    "ret_30d": -0.3693,
+    "from_high_30d": -0.3461
   },
   "scores": {
-    "sentiment": -0.607,
-    "momentum": -0.557,
-    "trend": -0.173
+    "sentiment": -0.614,
+    "momentum": -0.502,
+    "trend": -0.175
   },
   "context": {
-    "mayer_multiple": 0.673,
+    "mayer_multiple": 0.667,
     "ma200_slope_90d": -0.0016,
-    "ma_200w_multiple": 0.69,
-    "drawdown_from_ath": -0.622,
+    "ma_200w_multiple": 0.68,
+    "drawdown_from_ath": -0.626,
     "rsi_weekly": 26.7,
-    "active_addr_ratio": 1.004,
+    "active_addr_ratio": 1.035,
     "puell_multiple": 0.608,
     "fear_greed": 5.0,
     "funding_z": 0.57,
     "vol_percentile": 1.0,
-    "bollinger_width": 0.4922,
-    "btc_dominance": 54.2,
-    "ma_cross": -0.0615,
-    "roc_90d": -0.3903,
+    "bollinger_width": 0.4944,
+    "btc_dominance": 54.0,
+    "ma_cross": -0.0616,
+    "roc_90d": -0.3963,
     "breadth_90d": 0.667,
-    "ssr": 3.62,
+    "ssr": 3.37,
     "pi_cycle_gap": -0.491,
     "open_interest_usd": 5261419982.9448,
     "long_short_ratio": 2.0157,
-    "dvol": 73.61,
+    "dvol": 72.16,
     "us_10y_yield": 4.929,
     "vix": 26.23,
     "fed_funds_rate": 3.63,
@@ -404,7 +399,7 @@
     "public_company_btc_treasury": 1239004.0,
     "next_fomc_meeting": "2027-01-25"
   },
-  "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nCRYPTO MARKET STATE — 11 December 2026\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n  ▍ BEARISH (Back under $48,000, down 36% in a\n    month)\n    Momentum weakening · Sentiment: Extreme Fear\n    Phase: downtrend well underway\n    Long-term trend: down\n    Signal confidence: HIGH\n\n  ➔ BUDGET ACTION: CUT / defend tightly with a stop-loss\n    Cut back where campaigns are not paying off\n    and defend the rest with a strict stop-loss.\n    The headline is BEARISH with high confidence,\n    the Rally watch drop window that opened on 3\n    December is still active, and the model now\n    reads this as a downtrend well under way\n    rather than a short panic, so the earlier\n    'prepare a scale-up' stance is replaced by\n    tighter control: every acquisition campaign\n    keeps its 30-day return stop-loss, spend aimed\n    at active traders is trimmed first (they tend\n    to drift away before conditions improve), and\n    messaging leans toward stablecoins, safety and\n    education for new users. Keep the rebound\n    creatives on file, but only bring them back if\n    price closes above $49,500 for a few days or a\n    Rally watch signal fires (Bitcoin near $49,140\n    within the window). This is a budget posture,\n    not trading advice.\n\n  Why:\n  • Down about 36% over 30 days; back near $47,100\n    after a 6% one-day drop.\n  • Price is about 28% under its 50-day average,\n    51 days in a row.\n  • Fear & Greed is 5 out of 100; the model now\n    reads a downtrend well under way.\n  • Markets see about an 80% chance of another Fed\n    rate rise in January (PANews).\n\n  Changed today: —\n  Watch:\n    Bitcoin is still about 3.5% higher than a week\n    ago, but it gave back most of its latest\n    bounce in one day as US stocks fell over 3%,\n    so it sits close to the Rally watch line\n    without crossing it. A close above $49,500\n    (with the rally line near $49,140) would be\n    the first easing sign; a close below $44,750\n    and then $43,079 would deepen the fall.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
+  "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nCRYPTO MARKET STATE — 11 December 2026\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n  ▍ BEARISH (Under $47,000, down about 37% in a month)\n    Momentum weakening · Sentiment: Extreme Fear\n    Phase: downtrend well underway\n    Long-term trend: down\n    Signal confidence: HIGH\n\n  ➔ BUDGET ACTION: CUT / defend tightly with a stop-loss\n    Cut back where campaigns are not paying off\n    and defend the rest with a strict stop-loss.\n    The headline is BEARISH with high confidence,\n    the Rally watch drop window that opened on 3\n    December is still active, and the model now\n    reads this as a downtrend well under way\n    rather than a short panic, so the earlier\n    'prepare a scale-up' stance is replaced by\n    tighter control: every acquisition campaign\n    keeps its 30-day return stop-loss, spend aimed\n    at active traders is trimmed first (they tend\n    to drift away before conditions improve), and\n    messaging leans toward stablecoins, safety and\n    education for new users. Keep the rebound\n    creatives on file, but only bring them back if\n    price closes above $49,000 for a few days or a\n    Rally watch signal fires (Bitcoin near $49,140\n    within the window). This is a budget posture,\n    not trading advice.\n\n  Why:\n  • Down about 37% over 30 days; near $46,650 today.\n  • Price is about 29% under its 50-day average, 51\n    days in a row.\n  • Fear & Greed is 5 out of 100; the model reads a\n    downtrend well under way.\n  • Markets see about an 80% chance of another Fed\n    rate rise in January (PANews).\n\n  Changed today: —\n  Watch:\n    Bitcoin is still about 2.5% higher than a week\n    ago but sits below the Rally watch line, while\n    fear is close to its lowest possible reading.\n    A close above $49,000 (with the rally line\n    near $49,140) would be the first easing sign;\n    a close below $43,079 (the 30-day low) would\n    deepen the fall.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
   "disclaimer": "All indicators are trailing (they describe what already happened), not forecasts. This is a decision aid for budget posture, not a trading signal. Built on ~2.9 market cycles — treat it as direction, not a precise number.",
   "search_findings": {
     "social_volume": null,
@@ -440,34 +435,34 @@
     },
     "headlines": [
       {
-        "title": "US November CPI Annual Rate Comes in at 3.7%, In Line with Expectations",
-        "url": "https://www.panews.io/articles/01a26026-21dd-7007-a298-f62aa0c55c21",
-        "source": "PANews",
-        "date": "2026-12-10"
-      },
-      {
         "title": "Markets Boost Bets on Further Fed Rate Hikes Next Year",
         "url": "https://www.panews.io/articles/01a26039-b67b-7778-9cb3-cea68ab93b28",
         "source": "PANews",
         "date": "2026-12-10"
       },
       {
-        "title": "BTC Falls Below $47,000, Down 0.54% Intraday",
-        "url": "https://www.panews.io/articles/01a26221-7581-717e-bdf2-122eef821cdb",
-        "source": "PANews",
-        "date": "2026-12-10"
-      },
-      {
-        "title": "Security Alert: Researchers Say Old Ledger Firmware Has Taproot Vulnerability, Wallet Funds Already Moved",
-        "url": "https://www.panews.io/articles/01a26260-0eba-736b-b59e-b18813e4cfd0",
+        "title": "Older Ledger Devices Alleged to Pose Taproot Private Key Leak Risk; Users Advised to Update Firmware and Move Assets Immediately",
+        "url": "https://www.panews.io/articles/01a26290-6ffd-756d-ba00-19d79a5c2309",
         "source": "PANews",
         "date": "2026-12-11"
       },
       {
-        "title": "Coinbase: Custodied BTC to Complete Post-Quantum Upgrade by January 19, 2027",
-        "url": "https://www.panews.io/articles/01a2600f-f141-70a6-9c43-21b3b9300c0b",
+        "title": "Glassnode: Public Keys of 6.84 Million BTC Exposed Onchain, 34% of Total Supply",
+        "url": "https://www.panews.io/articles/01a263b6-1631-77dd-9719-8fd63230cf03",
         "source": "PANews",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Washington State Rules Coinbase Staking Services Are Not Securities, Ending 3.5-Year Dispute",
+        "url": "https://www.panews.io/articles/01a26313-f99f-755d-89e1-a598510ec6ec",
+        "source": "PANews",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "S&P Dow Jones Indices to Discontinue Multiple Bitcoin and Crypto Asset Indices After Dec. 18 Close",
+        "url": "https://www.panews.io/articles/01a26377-f21b-7517-9780-6c9d69428a6f",
+        "source": "PANews",
+        "date": "2026-12-11"
       }
     ]
   },
@@ -476,19 +471,19 @@
     "items": [
       {
         "theme": "Quantum-safe upgrades",
-        "why": "Since US security agencies warned on 2 December, custodians and networks are moving fast: Coinbase says its stored Bitcoin will finish moving to quantum-safer wallets around 19 January, Galaxy Research counts at least 600,000 BTC moved to safer addresses, and Aptos switched on quantum-safe signatures on its test network. Bitcoin developers also published a draft signature scheme, with no plan yet to switch it on.",
+        "why": "Since US security agencies warned on 2 December, custodians and networks are moving fast: Coinbase says its stored Bitcoin will finish moving to quantum-safer wallets around 19 January, Galaxy Research counts at least 600,000 BTC moved to safer addresses, and Aptos switched on quantum-safe signatures on its test network. Bitcoin developers also published a draft signature scheme, with no plan yet to switch it on. Glassnode adds that the public keys of about 6.84 million BTC, 34% of all supply, are already visible on the blockchain (PANews).",
         "tokens": [
           {
             "symbol": "BTC",
-            "change_24h_pct": -5.9
+            "change_24h_pct": -3.8
           },
           {
             "symbol": "APT",
-            "change_24h_pct": -3.3
+            "change_24h_pct": -4.6
           },
           {
             "symbol": "HBAR",
-            "change_24h_pct": -4.0
+            "change_24h_pct": -4.1
           }
         ],
         "marketing_angle": "A calm 'what quantum-safe means for your coins' explainer fits the questions users are asking this week.",
@@ -502,8 +497,8 @@
             "url": "https://www.panews.io/articles/01a26284-bfd1-733a-8d70-921a17d841b6"
           },
           {
-            "title": "Aptos Testnet Activates Post-Quantum Account Signatures, Mainnet Not Yet Enabled",
-            "url": "https://www.panews.io/articles/01a26066-a9c2-7571-a7eb-27970ade6af5"
+            "title": "Glassnode: Public Keys of 6.84 Million BTC Exposed Onchain, 34% of Total Supply",
+            "url": "https://www.panews.io/articles/01a263b6-1631-77dd-9719-8fd63230cf03"
           }
         ]
       },
@@ -513,11 +508,11 @@
         "tokens": [
           {
             "symbol": "AVAX",
-            "change_24h_pct": -2.0
+            "change_24h_pct": -2.9
           },
           {
             "symbol": "ONDO",
-            "change_24h_pct": -3.7
+            "change_24h_pct": -5.8
           }
         ],
         "marketing_angle": "An education piece on what tokenised stocks are, and who is building them, suits users curious about markets beyond crypto.",
@@ -542,11 +537,11 @@
         "tokens": [
           {
             "symbol": "FF",
-            "change_24h_pct": -16.3
+            "change_24h_pct": -12.8
           },
           {
             "symbol": "MON",
-            "change_24h_pct": -7.7
+            "change_24h_pct": -15.9
           }
         ],
         "marketing_angle": "A short 'what happens if a crypto project shuts down' guide supports trust without naming tokens to avoid.",
@@ -577,8 +572,8 @@
           "tone": "up",
           "date": "2026-12-09",
           "update": "The project says CLEAR is now trading on Upbit against the Korean won, Bitcoin and USDT, and that CLEAR staking, with rewards and a say in governance, is coming soon.",
-          "change_24h_pct": -7.2,
-          "change_7d_pct": -14.7,
+          "change_24h_pct": -5.2,
+          "change_7d_pct": -15.3,
           "sources": [
             {
               "title": "@ClearpoolFin: CLEAR live on Upbit (2026-12-09)",
@@ -597,8 +592,8 @@
           "tone": "up",
           "date": "2026-12-09",
           "update": "The project says its first quantum-safe upgrade went live on 5 December and that its privacy add-on, live on Avalanche, is being made quantum-adaptive. These are the project's own statements.",
-          "change_24h_pct": -3.3,
-          "change_7d_pct": -19.2,
+          "change_24h_pct": -4.2,
+          "change_7d_pct": -16.8,
           "sources": [
             {
               "title": "@COTInetwork: first post-quantum upgrade live (2026-12-05)",
@@ -617,8 +612,8 @@
           "tone": "up",
           "date": "2026-12-10",
           "update": "SpaceX received initial approval for a proposed data center of more than $50 billion in Arizona, as reported by Polymarket on X and in PANews's US pre-market briefing.",
-          "change_24h_pct": -1.6,
-          "change_7d_pct": -1.8,
+          "change_24h_pct": -0.6,
+          "change_7d_pct": 0.5,
           "sources": [
             {
               "title": "@Polymarket: SpaceX data center initial approval (2026-12-10)",
@@ -635,10 +630,10 @@
           "name": "Pons",
           "tag": "Exchange listing",
           "tone": "mid",
-          "date": "2026-12-10",
-          "update": "Robinhood Crypto listed PONS on 10 December (Robinhood on X, PANews), a few days after the project launched its V3 token launchpad. The price still fell about 25% in a day; one trader on X notes the drop began before the listing, and no source gives a clear reason.",
-          "change_24h_pct": -24.9,
-          "change_7d_pct": -3.4,
+          "date": "2026-12-11",
+          "update": "Robinhood Crypto listed PONS on 10 December (Robinhood on X, PANews), a few days after the project launched its V3 token launchpad. The price has since fallen about 23% in a day, as Market Insider noted on X on 11 December; no source gives a clear reason.",
+          "change_24h_pct": -23.4,
+          "change_7d_pct": 0.9,
           "sources": [
             {
               "title": "@RobinhoodApp: PONS now available on Robinhood Crypto (2026-12-10)",
@@ -647,6 +642,10 @@
             {
               "title": "PANews: Robinhood Crypto Now Lists Pons (PONS)",
               "url": "https://www.panews.io/articles/01a2608c-9be9-750b-b2c3-08703691c1c2"
+            },
+            {
+              "title": "@MrketInsider: PONS falls over 23% on the day (2026-12-11)",
+              "url": "https://x.com/MrketInsider/status/2131271080929267998"
             }
           ]
         },
@@ -656,9 +655,9 @@
           "tag": "Large move, no stated reason",
           "tone": "mid",
           "date": "2026-12-04",
-          "update": "The project says its network has run quantum-safe signatures since launch, and traders on X are promoting it as a quantum-safety play. The token still fell about 10% in a day and 20% in a week, and no source gives a reason.",
-          "change_24h_pct": -10.2,
-          "change_7d_pct": -20.1,
+          "update": "The project says its network has run quantum-safe signatures since launch, and traders on X are promoting it as a quantum-safety play. The token is still down about 19% over the week, and no source gives a reason.",
+          "change_24h_pct": 1.5,
+          "change_7d_pct": -19.4,
           "sources": [
             {
               "title": "@NaoXprotocol: live on mainnet with post-quantum signatures (2026-12-04)",
@@ -669,12 +668,12 @@
         {
           "symbol": "MARSCOIN",
           "name": "MarsCoin",
-          "tag": "Large move, no stated reason",
+          "tag": "No project news",
           "tone": "mid",
           "date": "2026-12-09",
-          "update": "X posts in the last week are mostly individual traders promoting the token; no project news was found. It fell about 10% in a day and no source gives a reason.",
-          "change_24h_pct": -9.9,
-          "change_7d_pct": -10.7,
+          "update": "X posts in the last week are mostly individual traders promoting the token; no project news was found. It fell about 6% in a day, and no source gives a reason.",
+          "change_24h_pct": -5.7,
+          "change_7d_pct": 0.2,
           "sources": [
             {
               "title": "@CryptoSocialsX: MARSCOIN mentions on X rising (2026-12-07)",
@@ -687,10 +686,10 @@
           "name": "Anthropic",
           "tag": "Data center paused",
           "tone": "down",
-          "date": "2026-12-10",
-          "update": "Nscale, an Nvidia-backed cloud firm, paused construction of a $45 billion data center being built for Anthropic because funding fell short, per Bloomberg as reported by Coin Bureau on X; PANews says Nscale is weighing a sale of the site. Separately PANews reports Anthropic's CEO was named TIME's 2026 Person of the Year.",
-          "change_24h_pct": -4.3,
-          "change_7d_pct": -5.5,
+          "date": "2026-12-11",
+          "update": "Nscale, an Nvidia-backed cloud firm, paused construction of a $45 billion data center being built for Anthropic because funding fell short, per Bloomberg as reported by Coin Bureau on X; PANews says Nscale is weighing a sale of the site. Separately, Anthropic published updates to its own risk report on 11 December, raising two AI risk ratings (Anthropic on X, PANews).",
+          "change_24h_pct": -3.7,
+          "change_7d_pct": -1.4,
           "sources": [
             {
               "title": "@coinbureau: Anthropic data center construction paused (2026-12-10)",
@@ -699,6 +698,10 @@
             {
               "title": "PANews: Nscale Weighs Sale of Flagship Data Center",
               "url": "https://www.panews.io/articles/01a2626c-d7d2-700f-819a-0e5303f8da72"
+            },
+            {
+              "title": "@AnthropicAI: two updates to the August 2026 Risk Report (2026-12-11)",
+              "url": "https://x.com/AnthropicAI/status/2131186019987063040"
             }
           ]
         }
@@ -713,7 +716,7 @@
       "quiet": [
         {
           "symbol": "IRYS",
-          "text": "Only individual traders' price posts in the last 7 days; no project news found. Down about 13% over 7 days."
+          "text": "Only individual traders' price posts in the last 7 days; no project news found. Down about 9% over 7 days."
         },
         {
           "symbol": "GTC",
@@ -733,9 +736,9 @@
           "symbol": "BTC",
           "name": "Bitcoin",
           "rank": 1,
-          "price_usd": 47068,
-          "change_24h_pct": -5.8,
-          "change_7d_pct": -12.6,
+          "price_usd": 46711,
+          "change_24h_pct": -4.0,
+          "change_7d_pct": -9.7,
           "tag": "Wallet security warning",
           "tone": "down",
           "date": "2026-12-10",
@@ -755,9 +758,9 @@
           "symbol": "ETH",
           "name": "Ethereum",
           "rank": 2,
-          "price_usd": 1454.75,
-          "change_24h_pct": -2.9,
-          "change_7d_pct": -11.2,
+          "price_usd": 1445.17,
+          "change_24h_pct": -2.6,
+          "change_7d_pct": -8.2,
           "tag": "Network change",
           "tone": "up",
           "date": "2026-12-10",
@@ -777,9 +780,9 @@
           "symbol": "BNB",
           "name": "BNB",
           "rank": 5,
-          "price_usd": 442.47,
-          "change_24h_pct": -2.3,
-          "change_7d_pct": -15.9,
+          "price_usd": 439.08,
+          "change_24h_pct": -2.4,
+          "change_7d_pct": -13.2,
           "tag": "Network change",
           "tone": "mid",
           "date": "2026-12-10",
@@ -799,9 +802,9 @@
           "symbol": "XRP",
           "name": "XRP",
           "rank": 6,
-          "price_usd": 0.779643,
-          "change_24h_pct": -3.6,
-          "change_7d_pct": -9.7,
+          "price_usd": 0.78305,
+          "change_24h_pct": -3.7,
+          "change_7d_pct": -7.2,
           "tag": "Lending product",
           "tone": "up",
           "date": "2026-12-10",
@@ -821,9 +824,9 @@
           "symbol": "SOL",
           "name": "Solana",
           "rank": 7,
-          "price_usd": 58.2,
-          "change_24h_pct": -5.5,
-          "change_7d_pct": -16.9,
+          "price_usd": 57.72,
+          "change_24h_pct": -5.1,
+          "change_7d_pct": -14.6,
           "tag": "Hack at validator host",
           "tone": "down",
           "date": "2026-12-09",
@@ -840,28 +843,29 @@
           ]
         },
         {
-          "symbol": "FIGR_HELOC",
-          "name": "Figure Heloc",
-          "rank": 8,
-          "price_usd": 1.002,
-          "change_24h_pct": -3.6,
-          "change_7d_pct": -1.5
-        },
-        {
           "symbol": "TRX",
           "name": "TRON",
           "rank": 9,
-          "price_usd": 0.26848,
+          "price_usd": 0.26859,
           "change_24h_pct": -0.9,
-          "change_7d_pct": -5.4
+          "change_7d_pct": -4.0,
+          "tag": "Legal step",
+          "date": "2026-12-11",
+          "note": "Tron founder Justin Sun says a California federal court ordered WLFI and its lawyers to pay some of his legal costs, as reported by Cointelegraph on X. This is his account of the order.",
+          "sources": [
+            {
+              "title": "@Cointelegraph: court orders WLFI to pay part of Justin Sun's legal costs (2026-12-11)",
+              "url": "https://x.com/Cointelegraph/status/2131193242129490353"
+            }
+          ]
         },
         {
           "symbol": "HYPE",
           "name": "Hyperliquid",
           "rank": 10,
-          "price_usd": 59.98,
-          "change_24h_pct": -5.9,
-          "change_7d_pct": -8.6,
+          "price_usd": 59.12,
+          "change_24h_pct": -6.1,
+          "change_7d_pct": -5.2,
           "tag": "Account losses",
           "tone": "down",
           "date": "2026-12-10",
@@ -881,13 +885,13 @@
           "symbol": "ZEC",
           "name": "Zcash",
           "rank": 11,
-          "price_usd": 750.0,
-          "change_24h_pct": -5.8,
-          "change_7d_pct": -22.1,
+          "price_usd": 733.8,
+          "change_24h_pct": -7.5,
+          "change_7d_pct": -19.3,
           "tag": "Network change",
           "tone": "up",
-          "date": "2026-12-10",
-          "note": "Zcash holders backed three proposals to protect the network against cryptographic risks, including post-quantum signatures, with over 99.8% support (The Block on X, PANews); a developer says the next upgrade's specification is believed to be finalised, per Crypto Banter on X.",
+          "date": "2026-12-11",
+          "note": "Zcash holders backed three proposals to protect the network against cryptographic risks, including post-quantum signatures, with over 99.8% support (The Block on X, PANews); a developer says the next upgrade's specification is believed to be finalised, per Crypto Banter on X. PANews reports the NU8 upgrade on the Zcash test network is confirmed for block 4,726,000.",
           "sources": [
             {
               "title": "@TheBlockCo: Zcash holders vote for quantum protections (2026-12-08)",
@@ -896,6 +900,10 @@
             {
               "title": "PANews: Zcash quantum-resistance proposals pass",
               "url": "https://www.panews.io/articles/01a2562b-dbb5-7551-9fc0-0d7ebdcfc395"
+            },
+            {
+              "title": "PANews: Zcash Testnet NU8 Upgrade Confirmed",
+              "url": "https://www.panews.io/articles/01a26376-5b91-7701-bed0-9dfb07bbcf6b"
             }
           ]
         },
@@ -904,8 +912,186 @@
           "name": "LEO Token",
           "rank": 12,
           "price_usd": 9.31,
-          "change_24h_pct": 2.4,
-          "change_7d_pct": 1.4
+          "change_24h_pct": 1.5,
+          "change_7d_pct": 1.5
+        },
+        {
+          "symbol": "DOGE",
+          "name": "Dogecoin",
+          "rank": 13,
+          "price_usd": 0.04724431,
+          "change_24h_pct": -3.1,
+          "change_7d_pct": -15.2
+        }
+      ],
+      "gold": [
+        {
+          "symbol": "PAXG",
+          "name": "PAX Gold",
+          "price_usd": 3638.12,
+          "change_24h_pct": -3.0,
+          "change_7d_pct": -0.5,
+          "tag": "Network expansion",
+          "tone": "mid",
+          "date": "2026-12-10",
+          "note": "Axelar says PAXG can now be moved from Ethereum to the XRP Ledger through its bridge; this is the bridge operator's own announcement.",
+          "sources": [
+            {
+              "title": "@axelar: bridge PAXG from Ethereum to the XRP Ledger (2026-12-10)",
+              "url": "https://x.com/axelar/status/2131066104386666604"
+            }
+          ]
+        },
+        {
+          "symbol": "XAUT",
+          "name": "Tether Gold",
+          "price_usd": 3641.7,
+          "change_24h_pct": -3.1,
+          "change_7d_pct": -0.4
+        }
+      ],
+      "gold_scope": "Tokens backed by physical gold, so they follow the gold price; not part of the top 10."
+    },
+    "headline_of_day": {
+      "as_of": "2026-12-11",
+      "topic": "Bitcoin quantum-safety push",
+      "headline": {
+        "title": "Glassnode: Public Keys of 6.84 Million BTC Exposed Onchain, 34% of Total Supply",
+        "source": "PANews",
+        "url": "https://www.panews.io/articles/01a263b6-1631-77dd-9719-8fd63230cf03"
+      },
+      "hype": {
+        "score": 91.8,
+        "level": "Strong",
+        "calibrating": true,
+        "basis": "14 PANews stories (7 flagged important), 7 widely shared X posts with about 20,000 likes and reposts, and 11 pieces from Pintu and Pluang."
+      },
+      "why": "Since the US security alert on 2 December, exchanges and networks are racing to move coins to quantum-safer addresses: Coinbase says its stored Bitcoin will be done by 19 January, and Glassnode says the public keys of about 6.84 million BTC, 34% of supply, are already visible on the blockchain. It is a separate story from the Ledger wallet flaw also in the news today, but both feed the same worry about wallet safety.",
+      "angle": "Many users will wonder whether their own Bitcoin is at risk right now; the sources say no working machine exists yet that can break Bitcoin's keys, and the work is about preparing early. The useful angle is practical: what a 'visible public key' means, why reused addresses matter, and why coins held on an exchange are handled by the exchange's own upgrade. Avoid any price view; explain the facts and the timeline.",
+      "ideas": [
+        "Explainer post: 'What does quantum-safe mean for my Bitcoin?' in five plain steps",
+        "FAQ article: Is my Bitcoin on an exchange affected, and what is the 19 January Coinbase date?",
+        "Short video: why reusing one Bitcoin address matters, with a simple wallet-safety checklist"
+      ],
+      "also_hot": [
+        {
+          "topic": "Tokenised stocks build-out",
+          "score": 73.9,
+          "level": "Strong"
+        },
+        {
+          "topic": "US stock and crypto sell-off",
+          "score": 69.1,
+          "level": "Strong"
+        }
+      ]
+    }
+  },
+  "marketing_segments": {
+    "as_of": "2026-12-11",
+    "social": {
+      "stance": "Reduce",
+      "strategy": "Keep posting calm and factual, with no offers or hype: Bitcoin is back near $46,650, about 37% lower than a month ago, fear is at 5 out of 100 and the drop window is open. Lean on safety and explainer content, since wallet security and the Fed are what people are asking about.",
+      "actions": [
+        {
+          "what": "Post a wallet-safety note",
+          "detail": "Researchers flagged a flaw in older Ledger firmware that has already been used to move funds (PANews); share plain steps for anyone using a hardware wallet, without naming blame."
+        },
+        {
+          "what": "Explain the Fed and inflation in plain words",
+          "detail": "November US inflation came in at 3.7% and markets see about an 80% chance of a January rate rise (PANews); post a short note on why rates matter for crypto, no forecast."
+        },
+        {
+          "what": "Keep one daily market recap",
+          "detail": "Say plainly that Bitcoin is near $46,650, a little lower again after US stocks fell over 3% yesterday, and name this week's markers: $49,000 above and $43,079 below."
+        },
+        {
+          "what": "Cover the quantum-safety moves",
+          "detail": "Coinbase plans to finish moving stored Bitcoin to quantum-safer wallets by 19 January (PANews); a calm explainer answers the worry behind this month's fall."
+        }
+      ]
+    },
+    "seo": {
+      "stance": "Prepare",
+      "strategy": "Publish quickly on what all three competitors are covering: the Fed and inflation, quantum safety and exchange security, and the Bitcoin fall. Keep everything factual, with reference levels and no forecasts.",
+      "actions": [
+        {
+          "what": "Publish 'November CPI and the January Fed meeting: what it means for crypto'",
+          "detail": "Likely to draw searches because inflation data landed overnight and a January rate rise is now widely expected; Pintu, Indodax and Pluang all have Fed pages up. Check against Reku's pages."
+        },
+        {
+          "what": "Refresh 'is my Bitcoin safe from quantum computers?'",
+          "detail": "Likely to draw searches because Pluang and Indodax are publishing several quantum and security pieces a day; add Coinbase's 19 January date and Galaxy's 600,000 BTC figure. Check against Reku's pages."
+        },
+        {
+          "what": "Update 'why is Bitcoin falling today'",
+          "detail": "Likely to draw searches because price dropped back under $48,000; add $49,000, $43,079 as reference levels, no forecast. Check against Reku's pages."
+        }
+      ]
+    },
+    "paid": {
+      "stance": "Reduce",
+      "strategy": "Cut back in line with 'CUT / defend tightly with a stop-loss': the drop window is open and the model now sees a longer downtrend, so trim trader-focused ads first and keep a reserve.",
+      "actions": [
+        {
+          "what": "Apply the 30-day return stop-loss strictly",
+          "detail": "Pause any acquisition campaign that misses it this week rather than waiting for month-end."
+        },
+        {
+          "what": "Trim ads aimed at active traders",
+          "detail": "Price is about 29% under its 50-day average and the Rally watch signal would need Bitcoin near $49,140; this group tends to drift away first in a long fall."
+        },
+        {
+          "what": "Keep a reserve and the rebound creatives on file",
+          "detail": "Do not launch them; review only if price closes above $49,000 for a few days or a Rally watch signal fires."
+        },
+        {
+          "what": "Keep small always-on spend on safety and stablecoins",
+          "detail": "Trust, security and stablecoin messages for new users stay on, sized down with the rest."
+        }
+      ]
+    },
+    "crm": {
+      "stance": "Hold",
+      "strategy": "Reassure and educate people who already have a Reku account, with no promotional pressure while the drop window is open.",
+      "actions": [
+        {
+          "what": "Send a security reminder to holders",
+          "detail": "Point users who keep coins in hardware wallets to the Ledger firmware warning (PANews) and Reku's own safety pages; plain steps, no alarm."
+        },
+        {
+          "what": "Send a plain explainer on the Fed and inflation",
+          "detail": "One in-app message on what a January rate rise could mean for crypto, framed as context, not a call."
+        },
+        {
+          "what": "Pause promotional pushes to dormant users",
+          "detail": "Keep regular lifecycle messages but hold win-back offers until the drop window closes."
+        },
+        {
+          "what": "Keep the onboarding journey ready",
+          "detail": "New sign-ups and first deposits tend to arrive 2-4 weeks after a rally, so have it ready for when a Rally watch signal fires."
+        }
+      ]
+    },
+    "research": {
+      "stance": "Monitor",
+      "strategy": "Tell other teams which few signals matter this week and what would change the read.",
+      "actions": [
+        {
+          "what": "Share the Rally watch status",
+          "detail": "State is drop since 3 December; a rally signal needs Bitcoin near $49,140, a new drop signal near $41,860, within the 14-day window."
+        },
+        {
+          "what": "Share this week's zone and bigger levels",
+          "detail": "Choppy between $43,079 and $49,000 (a normal week swings about $4,800); $43,079 is also the 30-day low, first level to win back $65,669 (50-day average)."
+        },
+        {
+          "what": "Flag the posture change",
+          "detail": "The budget action moved from 'hold and prepare a scale-up' to 'cut / defend with a stop-loss' as the model now reads a downtrend well under way."
+        },
+        {
+          "what": "Track the January Fed meeting",
+          "detail": "Markets see about an 80% chance of a rate rise at the 26-27 January meeting (PANews). Refresh the GTV study when new GTV data arrives."
         }
       ]
     }
@@ -950,6 +1136,15 @@
         "why": "A second US regulator has finished its stablecoin rules, moving the US stablecoin law closer to full use."
       },
       {
+        "headline": "Washington State Rules Coinbase Staking Services Are Not Securities, Ending 3.5-Year Dispute",
+        "source": "PANews",
+        "url": "https://www.panews.io/articles/01a26313-f99f-755d-89e1-a598510ec6ec",
+        "horizon": "medium",
+        "direction": "positive",
+        "size": "minor",
+        "why": "A US state regulator closing its case on staking removes one legal question for exchanges offering it."
+      },
+      {
         "headline": "Coinbase: Custodied BTC to Complete Post-Quantum Upgrade by January 19, 2027",
         "source": "PANews",
         "url": "https://www.panews.io/articles/01a2600f-f141-70a6-9c43-21b3b9300c0b",
@@ -979,140 +1174,31 @@
     ],
     "summary": {
       "short": "A hardware-wallet security flaw and a 3% one-day fall in US stocks add to the pressure over the next few days.",
-      "medium": "Rising bets on another Fed rate rise in January weigh on the coming weeks, only slightly offset by the FDIC finishing its stablecoin rules.",
+      "medium": "Rising bets on another Fed rate rise in January weigh on the coming weeks, only slightly offset by the FDIC finishing its stablecoin rules and Washington State closing its staking case against Coinbase.",
       "long": "Custodians moving coins to quantum-safer addresses, dated tokenised-stock plans at Nasdaq and Hong Kong's 0% fund tax add to the slow structural build-out."
     },
     "impact": {
       "short": -1.0,
-      "medium": -0.25,
+      "medium": 0.0,
       "long": 1.0
     },
     "cap": 0.1
   },
   "scores_base": {
-    "trend": -0.273,
-    "momentum": -0.532,
-    "sentiment": -0.507
+    "trend": -0.275,
+    "momentum": -0.502,
+    "sentiment": -0.514
   },
   "conviction_base": 85,
   "news_adjustment": {
     "sentiment": -0.1,
-    "momentum": -0.025,
+    "momentum": 0.0,
     "trend": 0.1
   },
   "news_flag": null,
-  "marketing_segments": {
-    "as_of": "2026-12-11",
-    "social": {
-      "stance": "Reduce",
-      "strategy": "Keep posting calm and factual, with no offers or hype: Bitcoin is back near $47,100, about 36% lower than a month ago, fear is at 5 out of 100 and the drop window is open. Lean on safety and explainer content, since wallet security and the Fed are what people are asking about.",
-      "actions": [
-        {
-          "what": "Post a wallet-safety note",
-          "detail": "Researchers flagged a flaw in older Ledger firmware that has already been used to move funds (PANews); share plain steps for anyone using a hardware wallet, without naming blame."
-        },
-        {
-          "what": "Explain the Fed and inflation in plain words",
-          "detail": "November US inflation came in at 3.7% and markets see about an 80% chance of a January rate rise (PANews); post a short note on why rates matter for crypto, no forecast."
-        },
-        {
-          "what": "Keep one daily market recap",
-          "detail": "Say plainly that Bitcoin is near $47,100, down about 6% in a day as US stocks fell over 3%, and name this week's markers: $49,500 above and $44,750 below."
-        },
-        {
-          "what": "Cover the quantum-safety moves",
-          "detail": "Coinbase plans to finish moving stored Bitcoin to quantum-safer wallets by 19 January (PANews); a calm explainer answers the worry behind this month's fall."
-        }
-      ]
-    },
-    "seo": {
-      "stance": "Prepare",
-      "strategy": "Publish quickly on what all three competitors are covering: the Fed and inflation, quantum safety and exchange security, and the Bitcoin fall. Keep everything factual, with reference levels and no forecasts.",
-      "actions": [
-        {
-          "what": "Publish 'November CPI and the January Fed meeting: what it means for crypto'",
-          "detail": "Likely to draw searches because inflation data landed overnight and a January rate rise is now widely expected; Pintu, Indodax and Pluang all have Fed pages up. Check against Reku's pages."
-        },
-        {
-          "what": "Refresh 'is my Bitcoin safe from quantum computers?'",
-          "detail": "Likely to draw searches because Pluang and Indodax are publishing several quantum and security pieces a day; add Coinbase's 19 January date and Galaxy's 600,000 BTC figure. Check against Reku's pages."
-        },
-        {
-          "what": "Update 'why is Bitcoin falling today'",
-          "detail": "Likely to draw searches because price dropped back under $48,000; add $49,500, $44,750 and $43,079 as reference levels, no forecast. Check against Reku's pages."
-        }
-      ]
-    },
-    "paid": {
-      "stance": "Reduce",
-      "strategy": "Cut back in line with 'CUT / defend tightly with a stop-loss': the drop window is open and the model now sees a longer downtrend, so trim trader-focused ads first and keep a reserve.",
-      "actions": [
-        {
-          "what": "Apply the 30-day return stop-loss strictly",
-          "detail": "Pause any acquisition campaign that misses it this week rather than waiting for month-end."
-        },
-        {
-          "what": "Trim ads aimed at active traders",
-          "detail": "Price is about 28% under its 50-day average and the Rally watch signal would need Bitcoin near $49,140; this group tends to drift away first in a long fall."
-        },
-        {
-          "what": "Keep a reserve and the rebound creatives on file",
-          "detail": "Do not launch them; review only if price closes above $49,500 for a few days or a Rally watch signal fires."
-        },
-        {
-          "what": "Keep small always-on spend on safety and stablecoins",
-          "detail": "Trust, security and stablecoin messages for new users stay on, sized down with the rest."
-        }
-      ]
-    },
-    "crm": {
-      "stance": "Hold",
-      "strategy": "Reassure and educate people who already have a Reku account, with no promotional pressure while the drop window is open.",
-      "actions": [
-        {
-          "what": "Send a security reminder to holders",
-          "detail": "Point users who keep coins in hardware wallets to the Ledger firmware warning (PANews) and Reku's own safety pages; plain steps, no alarm."
-        },
-        {
-          "what": "Send a plain explainer on the Fed and inflation",
-          "detail": "One in-app message on what a January rate rise could mean for crypto, framed as context, not a call."
-        },
-        {
-          "what": "Pause promotional pushes to dormant users",
-          "detail": "Keep regular lifecycle messages but hold win-back offers until the drop window closes."
-        },
-        {
-          "what": "Keep the onboarding journey ready",
-          "detail": "New sign-ups and first deposits tend to arrive 2-4 weeks after a rally, so have it ready for when a Rally watch signal fires."
-        }
-      ]
-    },
-    "research": {
-      "stance": "Monitor",
-      "strategy": "Tell other teams which few signals matter this week and what would change the read.",
-      "actions": [
-        {
-          "what": "Share the Rally watch status",
-          "detail": "State is drop since 3 December; a rally signal needs Bitcoin near $49,140, a new drop signal near $41,860, within the 14-day window."
-        },
-        {
-          "what": "Share this week's zone and bigger levels",
-          "detail": "Choppy between $44,750 and $49,500 (a normal week swings about $4,800); bigger floor $43,079 (30-day low), first level to win back $65,679 (50-day average)."
-        },
-        {
-          "what": "Flag the posture change",
-          "detail": "The budget action moved from 'hold and prepare a scale-up' to 'cut / defend with a stop-loss' as the model now reads a downtrend well under way."
-        },
-        {
-          "what": "Track the January Fed meeting",
-          "detail": "Markets see about an 80% chance of a rate rise at the 26-27 January meeting (PANews). Refresh the GTV study when new GTV data arrives."
-        }
-      ]
-    }
-  },
   "seo_competitors": {
     "as_of": "2026-12-11",
-    "window": "Pintu news RSS (65 posts, 9-10 Dec), Indodax Academy sitemap (77 posts, 4-10 Dec) and Pluang crypto news list (60 posts, 11 Dec); all three readable today.",
+    "window": "Pintu news RSS (65 posts, 9-11 Dec), Indodax Academy sitemap (77 posts, 4-11 Dec) and Pluang crypto news list (60 posts, 11 Dec); all three readable today.",
     "summary": "All three are writing about the Fed's rate rise and inflation, and Pluang and Indodax are heavy on quantum safety and exchange security. Pintu fills most of its feed with daily dollar-to-rupiah and gold pages, while Indodax mixes news with how-to explainers and mining hardware reviews.",
     "competitors": [
       {
@@ -1214,7 +1300,7 @@
         ],
         "priority": "High",
         "angle": "Daily price-drop explainers, e.g. Indodax's 'Bitcoin Dekati Dasar Bear Market' and Pluang's 'bitcoin di bawah 49 ribu jelang rilis inflasi cpi'.",
-        "action": "Update a 'why is Bitcoin falling today' page with $49,500, $44,750 and $43,079 as reference levels; likely to draw searches because price fell back under $48,000. Check against Reku's pages."
+        "action": "Update a 'why is Bitcoin falling today' page with $49,000 and $43,079 as reference levels; likely to draw searches because price fell back under $48,000. Check against Reku's pages."
       },
       {
         "topic": "Tokenised stocks and funds",

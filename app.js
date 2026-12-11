@@ -623,10 +623,12 @@ function renderNarratives(d) {
   const list = (d.narratives && d.narratives.items) || [];
   const nl = d.narratives && d.narratives.new_listings;
   const tc = d.narratives && d.narratives.top_coins;
-  if (!list.length && !(nl && nl.items && nl.items.length) && !(tc && tc.items && tc.items.length)) { panel.remove(); return; }
+  const hod = d.narratives && d.narratives.headline_of_day;
+  if (!list.length && !(nl && nl.items && nl.items.length) && !(tc && tc.items && tc.items.length) && !(hod && hod.topic)) { panel.remove(); return; }
   const box = document.getElementById("narratives");
   box.textContent = "";
   if (d.narratives.as_of) panel.querySelector(".kicker").textContent = `Narratives & altcoins · ${fmtDate(d.narratives.as_of)}`;
+  if (hod && hod.topic) renderHeadlineOfDay(box, hod);
   if (tc && tc.items && tc.items.length) renderTopCoins(box, tc);
   const themes = el("div", { class: "nl-wrap" });
   box.append(themes);
@@ -663,6 +665,34 @@ function renderNarratives(d) {
 }
 
 /* New on Reku: assets carrying the "Baru" tag on reku.id/markets, with what their projects said lately */
+/* Headline of the day: the story that is most talked about today, with its hype score and a content angle */
+function renderHeadlineOfDay(box, h) {
+  const wrap = el("div", { class: "nl-wrap hod" });
+  const lvl = h.hype && h.hype.level;
+  wrap.append(el("h4", { class: "nl-title", text: "Headline of the day" }));
+  wrap.append(el("div", { class: "hod-head" },
+    el("span", { class: "nl-tag " + (lvl === "Strong" ? "up" : lvl === "Medium" ? "mid" : ""), text: lvl ? `${lvl}${h.hype.score != null ? ` · ${Math.round(h.hype.score)}/100` : ""}${h.hype.calibrating ? " · calibrating" : ""}` : "" }),
+    el("span", { class: "hod-topic", text: h.topic || "" })));
+  if (h.headline && h.headline.title) {
+    wrap.append(el("p", { class: "nl-text" }, h.headline.url ? el("a", { href: h.headline.url, target: "_blank", rel: "noopener", text: h.headline.title }) : h.headline.title,
+      h.headline.source ? ` (${h.headline.source})` : ""));
+  }
+  if (h.why) wrap.append(el("p", { class: "nl-text", text: h.why }));
+  if (h.hype && h.hype.basis) wrap.append(el("p", { class: "nl-src", text: "Why it scores this: " + h.hype.basis }));
+  if (h.angle) wrap.append(el("p", { class: "nl-text" }, el("b", { text: "Angle for content: " }), h.angle));
+  if (h.ideas && h.ideas.length) {
+    const ul = el("ul", { class: "seg-actions" });
+    h.ideas.forEach((i) => ul.append(el("li", { text: i })));
+    wrap.append(ul);
+  }
+  if (h.also_hot && h.also_hot.length) {
+    wrap.append(el("p", { class: "nl-more" }, el("b", { text: "Also busy today: " }),
+      h.also_hot.map((x) => `${x.topic} (${x.level} ${Math.round(x.score)})`).join(" · ")));
+  }
+  wrap.append(el("p", { class: "chart-note", text: h.note || "The score measures how much a story is reported and shared today (PANews headlines, X posts and what Pintu, Indodax and Pluang published), not search interest. It describes the news; it is not a price view." }));
+  box.append(wrap);
+}
+
 /* Top coins by market cap (stablecoins, wrapped and staked copies left out): a fixed daily list with a line of news when there is one */
 function renderTopCoins(box, tc) {
   const wrap = el("div", { class: "nl-wrap" });
@@ -670,7 +700,7 @@ function renderTopCoins(box, tc) {
   wrap.append(el("p", { class: "nl-sub", text: tc.scope || "The largest cryptocurrencies by market cap, without stablecoins and wrapped or staked copies. Each line shows what was reported about the coin in the last few days." }));
   const price = (v) => v == null ? "—" : v >= 100 ? "$" + Math.round(v).toLocaleString("en-US") : v >= 1 ? "$" + v.toFixed(2) : "$" + v.toFixed(4);
   const chg = (label, v) => v == null ? "" : el("span", {}, `${label} `, el("span", { class: v >= 0 ? "up" : "down", text: `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(1)}%` }));
-  tc.items.forEach((it) => {
+  const addRow = (it) => {
     const id = el("div", { class: "nl-id" },
       el("span", { class: "nl-sym", text: it.symbol }),
       el("span", { class: "nl-name", text: `${it.name || ""}${it.rank ? ` · #${it.rank}` : ""}` }),
@@ -692,7 +722,13 @@ function renderTopCoins(box, tc) {
       body.append(el("p", { class: "nl-text nl-quiet", text: "Nothing notable reported in the last few days." }));
     }
     wrap.append(el("div", { class: "nl" }, id, body));
-  });
+  };
+  tc.items.forEach(addRow);
+  if (tc.gold && tc.gold.length) {
+    wrap.append(el("h4", { class: "nl-title nl-sub-title", text: "Gold tokens" }),
+      el("p", { class: "nl-sub", text: tc.gold_scope || "Tokens backed by physical gold, so they follow the gold price. They are not part of the top 10." }));
+    tc.gold.forEach(addRow);
+  }
   wrap.append(el("p", { class: "chart-note", text: "Prices and changes from CoinGecko (USD). News from X search results and PANews headlines; posts on X are reports by their authors, not confirmed facts. Describes what is happening; not a recommendation to buy any token." }));
   box.append(wrap);
 }

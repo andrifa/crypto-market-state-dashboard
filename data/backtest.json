@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T00:42:57.956599+00:00",
+  "generated": "2026-12-11T06:29:44.672625+00:00",
   "rows": 4469,
   "span": [
     "2014-09-17",
@@ -189,12 +189,12 @@
       },
       "90": {
         "rho": 0.002,
-        "p": 0.9104,
+        "p": 0.9101,
         "n": 2531
       },
       "180": {
         "rho": -0.039,
-        "p": 0.0554,
+        "p": 0.0555,
         "n": 2441
       }
     },
@@ -230,7 +230,7 @@
       },
       "180": {
         "rho": -0.004,
-        "p": 0.7846,
+        "p": 0.7847,
         "n": 4289
       }
     },
@@ -259,7 +259,7 @@
       },
       "90": {
         "rho": 0.012,
-        "p": 0.4462,
+        "p": 0.4463,
         "n": 4107
       },
       "180": {
@@ -553,7 +553,7 @@
     "regime_weighted_mean_fwd180": 0.6115,
     "uplift_pct_points": 10.84,
     "equity_strategy_x": 261.45,
-    "equity_buyhold_x": 103.01,
+    "equity_buyhold_x": 102.01,
     "strategy_maxdd": -0.655,
     "buyhold_maxdd": -0.834
   },
@@ -645,7 +645,7 @@
     "turn_median_lag_days": 53,
     "decision_uplift_pp": 10.84,
     "strategy_x": 261.45,
-    "buyhold_x": 103.01,
+    "buyhold_x": 102.01,
     "strategy_maxdd": -0.655,
     "buyhold_maxdd": -0.834,
     "headline": "Over 4469 days (2014-09-17\u20132026-12-11, ~2.9 cycles): the label flagged 7/8 major cycle tops and bottoms, a median 53 days after the price extreme. For shorter calls, 90-day directional accuracy is 61% (BULLISH\u2192up 66%, BEARISH\u2192down/flat 53%) vs a 59% base rate \u2014 crypto is noisy at that range, so most of the value is in the turn calls and in risk: following the posture lifted the acquisition-value proxy +10.8 points and cut the worst drawdown from 83% to 66%. Small sample (~2.9 cycles) \u2014 direction, not precision."

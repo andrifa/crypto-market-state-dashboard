@@ -4267,5 +4267,5 @@ date,close,regime,direction,sentiment_band,conviction,cycle,trend_score,momentum
 2026-12-07,47428.06,Bear,weakening,Extreme Fear,65.0,transition,-0.197,-0.396,-0.918,CUT / defend tightly with a stop-loss
 2026-12-08,47328.08,Bear,weakening,Extreme Fear,72.0,transition,-0.218,-0.469,-0.877,CUT / defend tightly with a stop-loss
 2026-12-09,50433.05,Bear,weakening,Extreme Fear,72.0,capitulation,-0.218,-0.514,-0.814,HOLD budget + prepare a scale-up plan
-2026-12-10,46920.25,Bear,weakening,Extreme Fear,72.0,capitulation,-0.257,-0.53,-0.9,HOLD budget + prepare a scale-up plan
-2026-12-11,47111.87,Bear,weakening,Extreme Fear,85.0,mid / late-bear,-0.273,-0.532,-0.507,CUT / defend tightly with a stop-loss
+2026-12-10,46920.25,Bear,weakening,Extreme Fear,72.0,capitulation,-0.257,-0.499,-0.906,HOLD budget + prepare a scale-up plan
+2026-12-11,46650.75,Bear,weakening,Extreme Fear,85.0,mid / late-bear,-0.275,-0.502,-0.514,CUT / defend tightly with a stop-loss
