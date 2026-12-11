@@ -141,8 +141,31 @@
   .nl-src a{color:var(--ink-soft); text-decoration:none; border-bottom:1px dotted var(--muted);}
   .nl-quiet{color:var(--muted);}
   .nl-sub-title{margin-top:16px;}
-  .hod-head{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin:2px 0 6px;}
-  .hod-topic{font-family:"Space Grotesk"; font-size:14.5px; font-weight:600; color:var(--ink);}
+  .hod-box{background:var(--purple-wash); border:1px solid var(--hair-strong); border-radius:16px; padding:16px; margin:0 0 24px;}
+  .hod-top{display:flex; align-items:baseline; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:12px;}
+  .hod-label{font-family:"IBM Plex Mono"; font-size:11.5px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--purple-2);}
+  .hod-sub{font-size:12px; color:var(--ink-soft);}
+  .hod-grid{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+  @media (max-width:760px){ .hod-grid{grid-template-columns:1fr;} }
+  .hod-card{background:var(--surface); border-radius:12px; padding:14px 16px; display:flex; flex-direction:column; gap:8px; min-width:0;}
+  .hod-card.first{grid-column:1 / -1; border:2px solid var(--purple-2);}
+  .hod-row{display:flex; align-items:center; gap:10px; flex-wrap:wrap;}
+  .hod-rank{width:26px; height:26px; border-radius:50%; background:var(--purple); color:var(--surface); display:flex; align-items:center; justify-content:center; font-family:"Space Grotesk"; font-weight:700; font-size:13px; flex:none;}
+  .hod-score{font-family:"IBM Plex Mono"; font-size:12px; color:var(--ink-soft);}
+  .hod-meter{position:relative; display:block; flex:1 1 110px; min-width:90px; height:6px; border-radius:3px; background:var(--surface-2);}
+  .hod-meter i{position:absolute; left:0; top:0; bottom:0; border-radius:3px; background:var(--purple-2);}
+  .hod-meter.strong i{background:var(--teal-deep);} .hod-meter.weak i{background:var(--muted);}
+  .hod-meter b{position:absolute; top:-3px; bottom:-3px; width:1px; background:var(--hair-strong);}
+  .hod-topic{margin:0; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); font-weight:600;}
+  .hod-title{margin:0; font-family:"Space Grotesk"; font-size:15px; font-weight:600; line-height:1.35; color:var(--ink);}
+  .hod-card.first .hod-title{font-size:18px;}
+  .hod-title a{color:inherit; text-decoration:none; border-bottom:1px dotted var(--muted);}
+  .hod-src{font-family:"Inter"; font-weight:400; font-size:12px; color:var(--muted);}
+  .hod-why{margin:0; font-size:12.5px; line-height:1.55; color:var(--ink-soft);}
+  .hod-angle{margin:0; font-size:13px; line-height:1.55; color:var(--ink);}
+  .hod-angle b{color:var(--purple-2);}
+  .hod-basis{margin:0; font-size:11.5px; line-height:1.5; color:var(--muted);}
+  .hod-note{margin:12px 0 0; font-size:11.5px; line-height:1.5; color:var(--muted);}
   .nl-more{margin:8px 0 0; font-size:12.5px; color:var(--ink-soft); line-height:1.55; max-width:78ch;}
   .nl-more b{color:var(--ink);}
   .sc-wrap{margin-top:18px; padding-top:16px; border-top:2px solid var(--hair);}
@@ -544,7 +567,7 @@
   <footer id="footer"></footer>
 </div>
 <noscript><div class="wrap">This page needs JavaScript to display the data.</div></noscript>
-<script src="app.js?v=20261211a"></script>
+<script src="app.js?v=20261211b"></script>
 <script src="glossary.js?v=20261123a"></script>
 </body>
 </html>

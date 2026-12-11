@@ -954,35 +954,71 @@
     },
     "headline_of_day": {
       "as_of": "2026-12-11",
-      "topic": "Bitcoin quantum-safety push",
-      "headline": {
-        "title": "Glassnode: Public Keys of 6.84 Million BTC Exposed Onchain, 34% of Total Supply",
-        "source": "PANews",
-        "url": "https://www.panews.io/articles/01a263b6-1631-77dd-9719-8fd63230cf03"
-      },
-      "hype": {
-        "score": 91.8,
-        "level": "Strong",
-        "calibrating": true,
-        "basis": "14 PANews stories (7 flagged important), 7 widely shared X posts with about 20,000 likes and reposts, and 11 pieces from Pintu and Pluang."
-      },
-      "why": "Since the US security alert on 2 December, exchanges and networks are racing to move coins to quantum-safer addresses: Coinbase says its stored Bitcoin will be done by 19 January, and Glassnode says the public keys of about 6.84 million BTC, 34% of supply, are already visible on the blockchain. It is a separate story from the Ledger wallet flaw also in the news today, but both feed the same worry about wallet safety.",
-      "angle": "Many users will wonder whether their own Bitcoin is at risk right now; the sources say no working machine exists yet that can break Bitcoin's keys, and the work is about preparing early. The useful angle is practical: what a 'visible public key' means, why reused addresses matter, and why coins held on an exchange are handled by the exchange's own upgrade. Avoid any price view; explain the facts and the timeline.",
-      "ideas": [
-        "Explainer post: 'What does quantum-safe mean for my Bitcoin?' in five plain steps",
-        "FAQ article: Is my Bitcoin on an exchange affected, and what is the 19 January Coinbase date?",
-        "Short video: why reusing one Bitcoin address matters, with a simple wallet-safety checklist"
-      ],
-      "also_hot": [
+      "calibrating": true,
+      "items": [
         {
-          "topic": "Tokenised stocks build-out",
-          "score": 73.9,
-          "level": "Strong"
+          "rank": 1,
+          "topic": "Bitcoin quantum-safety push",
+          "headline": {
+            "title": "Glassnode: Public Keys of 6.84 Million BTC Exposed Onchain, 34% of Total Supply",
+            "source": "PANews",
+            "url": "https://www.panews.io/articles/01a263b6-1631-77dd-9719-8fd63230cf03"
+          },
+          "hype": {
+            "score": 91.8,
+            "level": "Strong",
+            "calibrating": true,
+            "basis": "14 PANews stories (7 flagged important), 7 widely shared X posts with about 20,000 likes and reposts, and 11 pieces from Pintu and Pluang."
+          },
+          "why": "Since the US security alert on 2 December, exchanges and networks are racing to move coins to quantum-safer addresses: Coinbase says its stored Bitcoin will be done by 19 January, and Glassnode says the public keys of about 6.84 million BTC, 34% of supply, are already visible on the blockchain. It is a separate story from the Ledger wallet flaw also in the news today, but both feed the same worry about wallet safety.",
+          "angle": "Many users will wonder whether their own Bitcoin is at risk right now; the sources say no working machine exists yet that can break Bitcoin's keys, and the work is about preparing early. The useful angle is practical: what a 'visible public key' means, why reused addresses matter, and why coins held on an exchange are handled by the exchange's own upgrade. Avoid any price view; explain the facts and the timeline.",
+          "ideas": [
+            "Explainer post: 'What does quantum-safe mean for my Bitcoin?' in five plain steps",
+            "FAQ article: Is my Bitcoin on an exchange affected, and what is the 19 January Coinbase date?",
+            "Short video: why reusing one Bitcoin address matters, with a simple wallet-safety checklist"
+          ]
         },
         {
+          "rank": 2,
+          "topic": "Tokenised stocks build-out",
+          "headline": {
+            "title": "Data: Tokenized Stocks Market Cap Reaches $5.7 Billion, Up Nearly 250x Since Early 2024",
+            "source": "PANews",
+            "url": "https://www.panews.io/articles/01a2608e-056b-7392-9120-9b5aab180146"
+          },
+          "hype": {
+            "score": 73.9,
+            "level": "Strong",
+            "calibrating": true,
+            "basis": "3 PANews stories (1 flagged important), 1 widely shared X post, and 5 pieces from Indodax, Pintu and Pluang."
+          },
+          "why": "PANews reports the market value of tokenised stocks reached $5.7 billion, almost 250 times the level of early 2024. It also reports Grayscale expects tokenised securities to boom in 2027, and that Nasdaq, BNY and Payward completed a proof of concept for settling tokenised stocks.",
+          "angle": "Readers will ask what a tokenised stock really is, how it differs from owning the share, and who can trade it. A plain explainer that shows what the token represents and what it does not fits the interest without any view on prices. Say only what Reku itself offers.",
+          "ideas": [
+            "Explainer post: 'What is a tokenised stock?' with one simple example",
+            "Short video: three questions to ask before trading a tokenised stock"
+          ]
+        },
+        {
+          "rank": 3,
           "topic": "US stock and crypto sell-off",
-          "score": 69.1,
-          "level": "Strong"
+          "headline": {
+            "title": "Three Major US Stock Indices Continue to Slide; Dow Falls Over 1,000 Points, Down More Than 2%",
+            "source": "PANews",
+            "url": "https://www.panews.io/articles/01a26094-b281-76d0-9003-4b211e13fb12"
+          },
+          "hype": {
+            "score": 69.1,
+            "level": "Strong",
+            "calibrating": true,
+            "basis": "2 PANews stories (1 flagged important), 1 widely shared X post, and 5 pieces from Pintu and Pluang."
+          },
+          "why": "PANews reports the three major US stock indices kept falling, with the Dow down more than 1,000 points, and that crypto-related stocks dropped together at the close. One widely shared X post claims more than $2 trillion was wiped out of stock and crypto markets in four hours; that figure comes from a single account and is not repeated by PANews.",
+          "angle": "People will want to know whether crypto is falling together with stocks and how to stay calm. A factual recap that separates confirmed numbers (index moves) from unverified claims (the $2 trillion figure) helps. Facts only, no price view.",
+          "ideas": [
+            "Market recap post: what happened in US stocks and crypto today, facts only",
+            "Explainer: how often crypto and US stocks move together, and when they do not"
+          ]
         }
       ]
     }

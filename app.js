@@ -665,31 +665,43 @@ function renderNarratives(d) {
 }
 
 /* New on Reku: assets carrying the "Baru" tag on reku.id/markets, with what their projects said lately */
-/* Headline of the day: the story that is most talked about today, with its hype score and a content angle */
+/* Headline of the day: the three most talked-about stories today, each with its hype score, a content angle and ideas */
 function renderHeadlineOfDay(box, h) {
-  const wrap = el("div", { class: "nl-wrap hod" });
-  const lvl = h.hype && h.hype.level;
-  wrap.append(el("h4", { class: "nl-title", text: "Headline of the day" }));
-  wrap.append(el("div", { class: "hod-head" },
-    el("span", { class: "nl-tag " + (lvl === "Strong" ? "up" : lvl === "Medium" ? "mid" : ""), text: lvl ? `${lvl}${h.hype.score != null ? ` · ${Math.round(h.hype.score)}/100` : ""}${h.hype.calibrating ? " · calibrating" : ""}` : "" }),
-    el("span", { class: "hod-topic", text: h.topic || "" })));
-  if (h.headline && h.headline.title) {
-    wrap.append(el("p", { class: "nl-text" }, h.headline.url ? el("a", { href: h.headline.url, target: "_blank", rel: "noopener", text: h.headline.title }) : h.headline.title,
-      h.headline.source ? ` (${h.headline.source})` : ""));
-  }
-  if (h.why) wrap.append(el("p", { class: "nl-text", text: h.why }));
-  if (h.hype && h.hype.basis) wrap.append(el("p", { class: "nl-src", text: "Why it scores this: " + h.hype.basis }));
-  if (h.angle) wrap.append(el("p", { class: "nl-text" }, el("b", { text: "Angle for content: " }), h.angle));
-  if (h.ideas && h.ideas.length) {
-    const ul = el("ul", { class: "seg-actions" });
-    h.ideas.forEach((i) => ul.append(el("li", { text: i })));
-    wrap.append(ul);
-  }
-  if (h.also_hot && h.also_hot.length) {
-    wrap.append(el("p", { class: "nl-more" }, el("b", { text: "Also busy today: " }),
-      h.also_hot.map((x) => `${x.topic} (${x.level} ${Math.round(x.score)})`).join(" · ")));
-  }
-  wrap.append(el("p", { class: "chart-note", text: h.note || "The score measures how much a story is reported and shared today (PANews headlines, X posts and what Pintu, Indodax and Pluang published), not search interest. It describes the news; it is not a price view." }));
+  const items = (h.items && h.items.length) ? h.items
+    : [{ rank: 1, topic: h.topic, headline: h.headline, hype: h.hype, why: h.why, angle: h.angle, ideas: h.ideas }];   // older single-story shape
+  const wrap = el("div", { class: "hod-box" });
+  wrap.append(el("div", { class: "hod-top" },
+    el("span", { class: "hod-label", text: "Headline of the day" }),
+    el("span", { class: "hod-sub", text: `Top ${items.length} stories by hype score${h.calibrating || (items[0].hype && items[0].hype.calibrating) ? " · scale still calibrating" : ""}` })));
+  const grid = el("div", { class: "hod-grid" });
+  items.forEach((it, i) => {
+    const hy = it.hype || {};
+    const lvl = (hy.level || "").toLowerCase();
+    const card = el("div", { class: "hod-card" + (i === 0 ? " first" : "") });
+    const meter = el("span", { class: "hod-meter " + lvl, title: "Hype score out of 100; the lines mark Medium (35) and Strong (60)" },
+      el("i", { style: `width:${Math.max(0, Math.min(100, hy.score || 0))}%` }), el("b", { style: "left:35%" }), el("b", { style: "left:60%" }));
+    card.append(el("div", { class: "hod-row" },
+      el("span", { class: "hod-rank", text: String(it.rank || i + 1) }),
+      el("span", { class: "nl-tag " + (lvl === "strong" ? "up" : lvl === "medium" ? "mid" : ""), text: hy.level || "" }),
+      el("span", { class: "hod-score", text: hy.score != null ? `${Math.round(hy.score)}/100` : "" }),
+      meter));
+    card.append(el("p", { class: "hod-topic", text: it.topic || "" }));
+    if (it.headline && it.headline.title) {
+      card.append(el("p", { class: "hod-title" }, it.headline.url ? el("a", { href: it.headline.url, target: "_blank", rel: "noopener", text: it.headline.title }) : it.headline.title,
+        it.headline.source ? el("span", { class: "hod-src", text: ` ${it.headline.source}` }) : ""));
+    }
+    if (it.why) card.append(el("p", { class: "hod-why", text: it.why }));
+    if (it.angle) card.append(el("p", { class: "hod-angle" }, el("b", { text: "Angle for content: " }), it.angle));
+    if (it.ideas && it.ideas.length) {
+      const ul = el("ul", { class: "seg-actions" });
+      it.ideas.forEach((x) => ul.append(el("li", { text: x })));
+      card.append(ul);
+    }
+    if (hy.basis) card.append(el("p", { class: "hod-basis", text: "Why it scores this: " + hy.basis }));
+    grid.append(card);
+  });
+  wrap.append(grid);
+  wrap.append(el("p", { class: "hod-note", text: h.note || "Hype score (0-100): how much a story is reported and shared today. It adds up PANews headlines, X posts and what Pintu, Indodax and Pluang published (X engagement 35%, PANews 25%, competitors 20%, spread across the three 20%). Strong is 60+, Medium 35-59. It measures news volume, not search interest, and it is not a price view." }));
   box.append(wrap);
 }
 
