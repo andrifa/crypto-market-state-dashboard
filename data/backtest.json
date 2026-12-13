@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-12T00:04:45.607226+00:00",
-  "rows": 4470,
+  "generated": "2026-12-13T02:53:21.413603+00:00",
+  "rows": 4471,
   "span": [
     "2014-09-17",
-    "2026-12-12"
+    "2026-12-13"
   ],
   "horizons": [
     30,
@@ -15,291 +15,291 @@
       "30": {
         "rho": 0.076,
         "p": 0.0,
-        "n": 4241
+        "n": 4242
       },
       "90": {
         "rho": 0.133,
         "p": 0.0,
-        "n": 4181
+        "n": 4182
       },
       "180": {
         "rho": 0.141,
         "p": 0.0,
-        "n": 4091
+        "n": 4092
       }
     },
     "slope": {
       "30": {
         "rho": 0.054,
         "p": 0.0005,
-        "n": 4151
+        "n": 4152
       },
       "90": {
         "rho": 0.092,
         "p": 0.0,
-        "n": 4091
+        "n": 4092
       },
       "180": {
-        "rho": 0.069,
+        "rho": 0.07,
         "p": 0.0,
-        "n": 4001
+        "n": 4002
       }
     },
     "cross": {
       "30": {
         "rho": 0.047,
         "p": 0.0023,
-        "n": 4241
+        "n": 4242
       },
       "90": {
         "rho": 0.11,
         "p": 0.0,
-        "n": 4181
+        "n": 4182
       },
       "180": {
-        "rho": 0.114,
+        "rho": 0.115,
         "p": 0.0,
-        "n": 4091
+        "n": 4092
       }
     },
     "ma_200w": {
       "30": {
         "rho": 0.146,
         "p": 0.0,
-        "n": 3041
+        "n": 3042
       },
       "90": {
         "rho": 0.302,
         "p": 0.0,
-        "n": 2981
+        "n": 2982
       },
       "180": {
         "rho": 0.485,
         "p": 0.0,
-        "n": 2891
+        "n": 2892
       }
     },
     "rsi_w": {
       "30": {
         "rho": 0.093,
         "p": 0.0,
-        "n": 4337
+        "n": 4338
       },
       "90": {
         "rho": 0.156,
         "p": 0.0,
-        "n": 4277
+        "n": 4278
       },
       "180": {
         "rho": 0.151,
         "p": 0.0,
-        "n": 4187
+        "n": 4188
       }
     },
     "roc90": {
       "30": {
         "rho": 0.095,
         "p": 0.0,
-        "n": 4350
+        "n": 4351
       },
       "90": {
         "rho": 0.134,
         "p": 0.0,
-        "n": 4290
+        "n": 4291
       },
       "180": {
         "rho": 0.137,
         "p": 0.0,
-        "n": 4200
+        "n": 4201
       }
     },
     "breadth": {
       "30": {
         "rho": 0.1,
         "p": 0.0,
-        "n": 4351
+        "n": 4352
       },
       "90": {
-        "rho": 0.193,
+        "rho": 0.194,
         "p": 0.0,
-        "n": 4291
+        "n": 4292
       },
       "180": {
-        "rho": 0.225,
+        "rho": 0.226,
         "p": 0.0,
-        "n": 4201
+        "n": 4202
       }
     },
     "activity": {
       "30": {
         "rho": 0.182,
         "p": 0.0,
-        "n": 4241
+        "n": 4242
       },
       "90": {
         "rho": 0.277,
         "p": 0.0,
-        "n": 4181
+        "n": 4182
       },
       "180": {
         "rho": 0.346,
         "p": 0.0,
-        "n": 4091
+        "n": 4092
       }
     },
     "gap50": {
       "30": {
-        "rho": 0.095,
+        "rho": 0.096,
         "p": 0.0,
-        "n": 4391
+        "n": 4392
       },
       "90": {
         "rho": 0.135,
         "p": 0.0,
-        "n": 4331
+        "n": 4332
       },
       "180": {
-        "rho": 0.122,
+        "rho": 0.123,
         "p": 0.0,
-        "n": 4241
+        "n": 4242
       }
     },
     "fng": {
       "30": {
         "rho": 0.064,
         "p": 0.0003,
-        "n": 3203
+        "n": 3204
       },
       "90": {
-        "rho": 0.116,
+        "rho": 0.115,
         "p": 0.0,
-        "n": 3143
+        "n": 3144
       },
       "180": {
         "rho": 0.111,
         "p": 0.0,
-        "n": 3053
+        "n": 3054
       }
     },
     "funding": {
       "30": {
-        "rho": -0.001,
-        "p": 0.9397,
-        "n": 2592
+        "rho": -0.002,
+        "p": 0.934,
+        "n": 2593
       },
       "90": {
-        "rho": 0.003,
-        "p": 0.8996,
-        "n": 2532
+        "rho": 0.002,
+        "p": 0.9196,
+        "n": 2533
       },
       "180": {
         "rho": -0.039,
-        "p": 0.0543,
-        "n": 2442
+        "p": 0.0539,
+        "n": 2443
       }
     },
     "ssr": {
       "30": {
         "rho": 0.035,
-        "p": 0.0509,
-        "n": 3151
+        "p": 0.052,
+        "n": 3152
       },
       "90": {
         "rho": 0.036,
-        "p": 0.044,
-        "n": 3091
+        "p": 0.0457,
+        "n": 3092
       },
       "180": {
         "rho": 0.072,
         "p": 0.0001,
-        "n": 3001
+        "n": 3002
       }
     }
   },
   "context_indicators": {
     "drawdown": {
       "30": {
-        "rho": 0.011,
-        "p": 0.4468,
-        "n": 4440
+        "rho": 0.012,
+        "p": 0.4424,
+        "n": 4441
       },
       "90": {
         "rho": 0.038,
         "p": 0.0126,
-        "n": 4380
+        "n": 4381
       },
       "180": {
         "rho": -0.004,
-        "p": 0.7899,
-        "n": 4290
+        "p": 0.7954,
+        "n": 4291
       }
     },
     "pi_gap": {
       "30": {
         "rho": 0.04,
-        "p": 0.0111,
-        "n": 4091
+        "p": 0.0106,
+        "n": 4092
       },
       "90": {
         "rho": 0.092,
         "p": 0.0,
-        "n": 4031
+        "n": 4032
       },
       "180": {
-        "rho": 0.071,
+        "rho": 0.072,
         "p": 0.0,
-        "n": 3941
+        "n": 3942
       }
     },
     "vol_pctl": {
       "30": {
         "rho": 0.068,
         "p": 0.0,
-        "n": 4168
+        "n": 4169
       },
       "90": {
-        "rho": 0.012,
-        "p": 0.4596,
-        "n": 4108
+        "rho": 0.011,
+        "p": 0.4735,
+        "n": 4109
       },
       "180": {
         "rho": -0.045,
-        "p": 0.0043,
-        "n": 4018
+        "p": 0.0042,
+        "n": 4019
       }
     },
     "bb_width": {
       "30": {
         "rho": 0.033,
-        "p": 0.026,
-        "n": 4421
+        "p": 0.0259,
+        "n": 4422
       },
       "90": {
         "rho": -0.051,
-        "p": 0.0007,
-        "n": 4361
+        "p": 0.0008,
+        "n": 4362
       },
       "180": {
         "rho": -0.142,
         "p": 0.0,
-        "n": 4271
+        "n": 4272
       }
     },
     "puell": {
       "30": {
-        "rho": 0.041,
-        "p": 0.0071,
-        "n": 4241
+        "rho": 0.042,
+        "p": 0.0066,
+        "n": 4242
       },
       "90": {
         "rho": 0.024,
-        "p": 0.1167,
-        "n": 4181
+        "p": 0.1177,
+        "n": 4182
       },
       "180": {
         "rho": -0.092,
         "p": 0.0,
-        "n": 4091
+        "n": 4092
       }
     }
   },
@@ -308,67 +308,67 @@
       "30": [
         0.0097,
         0.054,
-        0.0354,
-        0.0789,
-        0.1322
+        0.035,
+        0.0785,
+        0.1326
       ],
       "90": [
         0.0913,
         0.1304,
-        0.1331,
-        0.272,
-        0.4814
+        0.1314,
+        0.2727,
+        0.4815
       ],
       "180": [
-        0.3172,
-        0.1422,
-        0.4337,
-        0.5405,
-        1.1929
+        0.3158,
+        0.143,
+        0.4293,
+        0.5444,
+        1.1921
       ]
     },
     "momentum": {
       "30": [
         0.0207,
         0.0134,
-        0.0241,
-        0.0876,
-        0.1414
+        0.0237,
+        0.0877,
+        0.1412
       ],
       "90": [
         0.0395,
         0.111,
-        0.1659,
-        0.3152,
-        0.4148
+        0.1656,
+        0.3122,
+        0.4172
       ],
       "180": [
-        0.1759,
-        0.2175,
-        0.4127,
-        0.7058,
-        1.0032
+        0.1758,
+        0.2164,
+        0.4131,
+        0.7062,
+        1.0021
       ]
     },
     "sentiment": {
       "30": [
         0.0418,
-        -0.0028,
-        0.0175,
+        -0.0029,
+        0.0171,
         0.0615,
         0.0587
       ],
       "90": [
         0.0495,
         0.0998,
-        0.1666,
-        0.1699,
+        0.166,
+        0.1696,
         0.1939
       ],
       "180": [
         0.1312,
-        0.3979,
-        0.4364,
+        0.3981,
+        0.4351,
         0.3493,
         0.2734
       ]
@@ -377,10 +377,10 @@
   "regime": {
     "30": {
       "Bull": {
-        "n": 2376,
-        "mean": 0.0847,
+        "n": 2377,
+        "mean": 0.0845,
         "se": 0.0291,
-        "median": 0.0359,
+        "median": 0.0358,
         "win": 0.572,
         "worst": -0.6032
       },
@@ -403,10 +403,10 @@
     },
     "90": {
       "Bull": {
-        "n": 2316,
-        "mean": 0.3062,
-        "se": 0.1217,
-        "median": 0.1614,
+        "n": 2317,
+        "mean": 0.3059,
+        "se": 0.1216,
+        "median": 0.161,
         "win": 0.658,
         "worst": -0.6214
       },
@@ -445,11 +445,11 @@
         "worst": -0.6067
       },
       "Bear": {
-        "n": 1336,
-        "mean": 0.1551,
-        "se": 0.2194,
-        "median": -0.0117,
-        "win": 0.495,
+        "n": 1337,
+        "mean": 0.1548,
+        "se": 0.2193,
+        "median": -0.0121,
+        "win": 0.494,
         "worst": -0.6039
       }
     }
@@ -457,7 +457,7 @@
   "conviction": {
     "low <40": {
       "n": 202,
-      "mean": -0.0548,
+      "mean": -0.0547,
       "se": 0.2507,
       "win": 0.47
     },
@@ -468,8 +468,8 @@
       "win": 0.52
     },
     "high >=60": {
-      "n": 2839,
-      "mean": 0.2221,
+      "n": 2840,
+      "mean": 0.2219,
       "se": 0.1018,
       "win": 0.647
     }
@@ -544,25 +544,25 @@
     ]
   },
   "phase_agreement": {
-    "days": 4470,
+    "days": 4471,
     "agree_rate": 0.803,
     "wrong_way_rate": 0.186
   },
   "decision": {
-    "flat_mean_fwd180": 0.5029,
-    "regime_weighted_mean_fwd180": 0.6114,
-    "uplift_pct_points": 10.85,
+    "flat_mean_fwd180": 0.5028,
+    "regime_weighted_mean_fwd180": 0.6113,
+    "uplift_pct_points": 10.86,
     "equity_strategy_x": 261.45,
-    "equity_buyhold_x": 102.8,
+    "equity_buyhold_x": 104.78,
     "strategy_maxdd": -0.655,
     "buyhold_maxdd": -0.834
   },
   "scorecard": {
     "span": [
       "2014-09-17",
-      "2026-12-12"
+      "2026-12-13"
     ],
-    "days": 4470,
+    "days": 4471,
     "cycles": 2.9,
     "transitions": 60,
     "per_year": 4.9,
@@ -573,43 +573,43 @@
         "bear_down_rate": 0.462,
         "base_up_rate": 0.562,
         "edge": -0.031,
-        "n": 3785,
+        "n": 3786,
         "n_effective": 126.2
       },
       "90": {
         "directional_accuracy": 0.611,
         "bull_up_rate": 0.658,
         "bear_down_rate": 0.533,
-        "base_up_rate": 0.586,
+        "base_up_rate": 0.585,
         "edge": 0.025,
-        "n": 3725,
+        "n": 3726,
         "n_effective": 41.4
       },
       "180": {
-        "directional_accuracy": 0.646,
+        "directional_accuracy": 0.647,
         "bull_up_rate": 0.729,
-        "bear_down_rate": 0.505,
+        "bear_down_rate": 0.506,
         "base_up_rate": 0.639,
-        "edge": 0.007,
-        "n": 3635,
+        "edge": 0.008,
+        "n": 3636,
         "n_effective": 20.2
       },
       "365": {
         "directional_accuracy": 0.578,
         "bull_up_rate": 0.739,
-        "bear_down_rate": 0.261,
+        "bear_down_rate": 0.262,
         "base_up_rate": 0.708,
         "edge": -0.13,
-        "n": 3467,
+        "n": 3468,
         "n_effective": 9.5
       },
       "730": {
         "directional_accuracy": 0.558,
         "bull_up_rate": 0.801,
         "bear_down_rate": 0.117,
-        "base_up_rate": 0.822,
+        "base_up_rate": 0.821,
         "edge": -0.264,
-        "n": 3218,
+        "n": 3219,
         "n_effective": 4.4
       },
       "1095": {
@@ -617,8 +617,8 @@
         "bull_up_rate": 0.996,
         "bear_down_rate": 0.0,
         "base_up_rate": 0.998,
-        "edge": -0.371,
-        "n": 2925,
+        "edge": -0.37,
+        "n": 2926,
         "n_effective": 2.7
       }
     },
@@ -634,7 +634,7 @@
       "bear": {
         "n": 16,
         "accuracy": 0.312,
-        "avg_move": -0.017
+        "avg_move": -0.016
       }
     },
     "ordering_horizons_ok": "3/3",
@@ -643,11 +643,11 @@
     "turn_detection_rate": 0.875,
     "turns_detected": "7/8",
     "turn_median_lag_days": 53,
-    "decision_uplift_pp": 10.85,
+    "decision_uplift_pp": 10.86,
     "strategy_x": 261.45,
-    "buyhold_x": 102.8,
+    "buyhold_x": 104.78,
     "strategy_maxdd": -0.655,
     "buyhold_maxdd": -0.834,
-    "headline": "Over 4470 days (2014-09-17\u20132026-12-12, ~2.9 cycles): the label flagged 7/8 major cycle tops and bottoms, a median 53 days after the price extreme. For shorter calls, 90-day directional accuracy is 61% (BULLISH\u2192up 66%, BEARISH\u2192down/flat 53%) vs a 59% base rate \u2014 crypto is noisy at that range, so most of the value is in the turn calls and in risk: following the posture lifted the acquisition-value proxy +10.8 points and cut the worst drawdown from 83% to 66%. Small sample (~2.9 cycles) \u2014 direction, not precision."
+    "headline": "Over 4471 days (2014-09-17\u20132026-12-13, ~2.9 cycles): the label flagged 7/8 major cycle tops and bottoms, a median 53 days after the price extreme. For shorter calls, 90-day directional accuracy is 61% (BULLISH\u2192up 66%, BEARISH\u2192down/flat 53%) vs a 58% base rate \u2014 crypto is noisy at that range, so most of the value is in the turn calls and in risk: following the posture lifted the acquisition-value proxy +10.9 points and cut the worst drawdown from 83% to 66%. Small sample (~2.9 cycles) \u2014 direction, not precision."
   }
 }
