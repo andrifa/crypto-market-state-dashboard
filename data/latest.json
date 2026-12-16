@@ -646,45 +646,25 @@
     ],
     "new_listings": {
       "count": 10,
-      "scope": "Carried over from the 15 December reading: Reku's New Listings tab (reku.id/markets) could not be read on 16 December, so these are the first 10 assets as listed then, with X search and PANews over the 7 days to 15 December.",
+      "scope": "The first 10 assets on Reku's New Listings tab (reku.id/markets), in the order shown there, from X search and PANews over the last 7 days.",
       "items": [
         {
-          "symbol": "CLEAR",
-          "name": "Clearpool",
-          "tag": "Product update",
+          "symbol": "ANTB",
+          "name": "Anthropic",
+          "tag": "Company news",
           "tone": "up",
-          "date": "2026-12-14",
-          "update": "The project says CLEAR staking went live on 14 December: holders stake on Ethereum and receive stCLEAR, with a target of about 5% a year for the first year, paid in CLEAR and variable, and a 30-day wait to unstake. This follows its Upbit listing on 9 December.",
-          "change_24h_pct": -7.3,
-          "change_7d_pct": -3.3,
+          "date": "2026-12-15",
+          "update": "Kalshi reported on X that Anthropic signed a 15-year lease for a 55-megawatt data center in Sydney on 15 December, and Brew Markets noted the shares are up about 75% from their 25 November low. Solana says 52% of trading in tokenized Anthropic stock on decentralized exchanges last week was on its network. This is company news, not crypto; the asset tracks the company's shares.",
+          "change_24h_pct": 6.0,
+          "change_7d_pct": 16.8,
           "sources": [
             {
-              "title": "@ClearpoolFin: staking is live (2026-12-14)",
-              "url": "https://x.com/ClearpoolFin/status/2132377775294337125"
+              "title": "@Kalshi_Finance: 15-year Sydney data center lease (2026-12-15)",
+              "url": "https://x.com/Kalshi_Finance/status/2132875839150944428"
             },
             {
-              "title": "@ClearpoolFin: live on Upbit (2026-12-09)",
-              "url": "https://x.com/ClearpoolFin/status/2130557436058862045"
-            }
-          ]
-        },
-        {
-          "symbol": "PONS",
-          "name": "Pons",
-          "tag": "Exchange listing",
-          "tone": "up",
-          "date": "2026-12-13",
-          "update": "Robinhood announced on 10 December that PONS can be traded on Robinhood Crypto. GeckoTerminal reported on X on 13 December that its market value was back above $100 million after a strong week; it is still down about 7% in the last 24 hours.",
-          "change_24h_pct": -7.3,
-          "change_7d_pct": 20.9,
-          "sources": [
-            {
-              "title": "@RobinhoodApp: PONS listed on Robinhood Crypto (2026-12-10)",
-              "url": "https://x.com/RobinhoodApp/status/2131044762333417502"
-            },
-            {
-              "title": "@GeckoTerminal: back above $100M market value (2026-12-13)",
-              "url": "https://x.com/GeckoTerminal/status/2132010752328487171"
+              "title": "@solana: 52% of tokenized Anthropic DEX volume (2026-12-15)",
+              "url": "https://x.com/solana/status/2132936233974112765"
             }
           ]
         },
@@ -693,118 +673,138 @@
           "name": "SpaceX",
           "tag": "Company news",
           "tone": "mid",
-          "date": "2026-12-14",
-          "update": "According to the US Treasury, as reported by Watcher.Guru and The Kobeissi Letter on X, about 2 million US children's 'Trump Accounts' received their first donated SpaceX shares on 14 December. This is news about the company, not about crypto; the asset tracks the company's shares.",
-          "change_24h_pct": 1.0,
-          "change_7d_pct": 13.9,
+          "date": "2026-12-16",
+          "update": "The Insider Paper reported on X on 16 December a fire at SpaceX's Massey's test site at Starbase; no details on damage were given. Pintu reports Starship Flight 16 is scheduled for 20 December. This is company news, not crypto; the asset tracks the company's shares.",
+          "change_24h_pct": 2.4,
+          "change_7d_pct": 13.1,
           "sources": [
             {
-              "title": "@WatcherGuru: Trump Accounts receive first SpaceX shares (2026-12-14)",
-              "url": "https://x.com/WatcherGuru/status/2132480111584882704"
+              "title": "@TheInsiderPaper: fire at Massey's test site (2026-12-16)",
+              "url": "https://x.com/TheInsiderPaper/status/2133035794155868573"
             },
             {
-              "title": "@KobeissiLetter: about 2 million children receive SpaceX shares (2026-12-14)",
-              "url": "https://x.com/KobeissiLetter/status/2132481069567906018"
+              "title": "Pintu: SpaceX jadwalkan Starship Flight 16 pada 20 Desember (2026-12-15)",
+              "url": "https://pintu.co.id/news/308636-spacex-jadwalkan-starship-flight-16-perubahan-tangkap-booster"
             }
           ]
         },
         {
-          "symbol": "ANTB",
-          "name": "Anthropic",
-          "tag": "Company news",
-          "tone": "mid",
-          "date": "2026-12-14",
-          "update": "Unusual Whales reported on X that Anthropic's shares hit a new record of $131.18 on 14 December, and PANews reports TeraWulf plans a $5.25 billion bond to build data centers leased to Anthropic. This is company news, not crypto; the asset tracks the company's shares.",
-          "change_24h_pct": 3.5,
-          "change_7d_pct": 12.2,
+          "symbol": "PONS",
+          "name": "Pons",
+          "tag": "Exchange listing",
+          "tone": "up",
+          "date": "2026-12-15",
+          "update": "Robinhood UK listed PONS on 15 December, after Robinhood Crypto in the US added it on 10 December. The project says more than $18 billion has traded through Pons on Robinhood Chain. PONS is up about 16% in 24 hours and about 36% over seven days.",
+          "change_24h_pct": 15.6,
+          "change_7d_pct": 35.9,
           "sources": [
             {
-              "title": "@unusual_whales: new record high (2026-12-14)",
-              "url": "https://x.com/unusual_whales/status/2132577048371872022"
+              "title": "@Robinhood_UK: PONS now available (2026-12-15)",
+              "url": "https://x.com/Robinhood_UK/status/2132915263301361819"
             },
             {
-              "title": "TeraWulf Plans $5.25B Bond Issuance to Finance Anthropic Data Center Project",
-              "url": "https://www.panews.io/articles/01a274bb-a128-77ac-806e-e52940b44837"
+              "title": "@RobinhoodApp: PONS listed on Robinhood Crypto (2026-12-10)",
+              "url": "https://x.com/RobinhoodApp/status/2131044762333417502"
             }
           ]
         },
         {
-          "symbol": "NAORIS",
-          "name": "NaoX Protocol",
-          "tag": "Large move, no stated reason",
+          "symbol": "CLEAR",
+          "name": "Clearpool",
+          "tag": "Exchange support",
           "tone": "mid",
-          "date": "2026-12-14",
-          "update": "Down about 14% in 24 hours and about 31% over seven days. Posts this week only list it among 'quantum-resistant' projects, and no outlet or project post gives a reason for the fall.",
-          "change_24h_pct": -14.3,
-          "change_7d_pct": -30.7,
+          "date": "2026-12-15",
+          "update": "Clearpool says Korean exchange Bithumb will swap CPOOL into CLEAR 1:1, with CPOOL deposits and withdrawals paused from 15 December; the project repeated on 16 December that CLEAR staking is live, targeting about 5% a year.",
+          "change_24h_pct": -5.5,
+          "change_7d_pct": -0.9,
           "sources": [
             {
-              "title": "@cryptoissimple: quantum-resistance watchlist (2026-12-12)",
-              "url": "https://x.com/cryptoissimple/status/2131657889626386871"
-            }
-          ]
-        },
-        {
-          "symbol": "MARSCOIN",
-          "name": "MarsCoin",
-          "tag": "Large move, no stated reason",
-          "tone": "mid",
-          "date": "2026-12-14",
-          "update": "Down about 15% in 24 hours; the posts found are promotion by traders, not news from the project or an outlet, and no reason is reported.",
-          "change_24h_pct": -15.2,
-          "change_7d_pct": 2.9,
-          "sources": [
+              "title": "@ClearpoolFin: Bithumb supports CPOOL to CLEAR swap (2026-12-15)",
+              "url": "https://x.com/ClearpoolFin/status/2132673510095102299"
+            },
             {
-              "title": "@army_shiba: promotional post (2026-12-14)",
-              "url": "https://x.com/army_shiba/status/2132371343056277752"
+              "title": "@ClearpoolFin: staking is live (2026-12-16)",
+              "url": "https://x.com/ClearpoolFin/status/2133031306321912226"
             }
           ]
         },
         {
           "symbol": "COTI",
           "name": "COTI",
-          "tag": "Large wallet transfer",
-          "tone": "down",
-          "date": "2026-12-14",
-          "update": "On-chain trackers report on X that about 10 million COTI moved from an old COTI foundation wallet to a Binance deposit address on 14 December, the second such move, about 20 million in total. The project has not commented in the posts found; a transfer to an exchange is not a confirmed sale.",
-          "change_24h_pct": -6.5,
-          "change_7d_pct": -10.8,
+          "tag": "Product update",
+          "tone": "mid",
+          "date": "2026-12-15",
+          "update": "COTI introduced Interphase on 15 December, a privacy layer to send, swap and pay across blockchains without publicly linking wallets. On 14 December on-chain trackers reported about 10 million COTI moved from an old foundation wallet to Binance; the project has not commented on that, and a transfer is not a confirmed sale.",
+          "change_24h_pct": -1.1,
+          "change_7d_pct": -11.3,
           "sources": [
+            {
+              "title": "@COTInetwork: Meet Interphase (2026-12-15)",
+              "url": "https://x.com/COTInetwork/status/2132853191901655060"
+            },
             {
               "title": "@CipherAppStore: 10M COTI moved to Binance (2026-12-14)",
               "url": "https://x.com/CipherAppStore/status/2132470870127903112"
-            },
+            }
+          ]
+        },
+        {
+          "symbol": "NAORIS",
+          "name": "NaoX Protocol",
+          "tag": "Large wallet transfer",
+          "tone": "mid",
+          "date": "2026-12-13",
+          "update": "An on-chain account reported on X that one wallet withdrew nearly 80 million NAORIS (about $1.76 million) from KuCoin on 13 December. The token is up about 5% in 24 hours but still about 36% lower over seven days; no project news explains the fall.",
+          "change_24h_pct": 4.6,
+          "change_7d_pct": -35.5,
+          "sources": [
             {
-              "title": "@iamsstef: second transfer, about 20M total (2026-12-14)",
-              "url": "https://x.com/iamsstef/status/2132461521938604216"
+              "title": "@ArslanOnChain: 80M NAORIS withdrawn from KuCoin (2026-12-13)",
+              "url": "https://x.com/ArslanOnChain/status/2132077972098252815"
+            }
+          ]
+        },
+        {
+          "symbol": "DODO",
+          "name": "DODO",
+          "tag": "Large move, no stated reason",
+          "tone": "mid",
+          "date": "2026-12-15",
+          "update": "Up about 13% in 24 hours. The only posts found are lists of coins leaving Binance (15 December) and memes; no project or outlet gives a reason for the rise.",
+          "change_24h_pct": 13.1,
+          "change_7d_pct": 13.1,
+          "sources": [
+            {
+              "title": "@CW8900: coins with Binance outflows (2026-12-15)",
+              "url": "https://x.com/CW8900/status/2132824627240186044"
             }
           ]
         }
       ],
       "also": [
         {
+          "symbol": "ANTB",
+          "text": "Anthropic says AI agents now 'substantially outnumber employees' at the company, per Watcher.Guru (15 December).",
+          "url": "https://x.com/WatcherGuru/status/2132909072265494530"
+        },
+        {
           "symbol": "COTI",
           "text": "The project says its privacy add-on is becoming 'quantum-adaptive' (9 December); no date for the change is given.",
           "url": "https://x.com/COTInetwork/status/2130704113025548769"
-        },
-        {
-          "symbol": "SPCXB",
-          "text": "A SpaceX-watching account reports Starship Flight 16 is targeting launch as early as 20 December, pending approval (14 December).",
-          "url": "https://x.com/cb_doge/status/2132552713984512434"
         }
       ],
       "quiet": [
         {
           "symbol": "IRYS",
-          "text": "Only trading-signal promotion on X this week and no PANews coverage."
+          "text": "Only token-checker and trading-setup posts on X this week and no PANews coverage."
         },
         {
           "symbol": "GTC",
-          "text": "No fresh news from Gitcoin in the last 7 days; only general mentions of its founder."
+          "text": "No fresh news from Gitcoin in the last 7 days; down about 18% over the week with no stated reason."
         },
         {
-          "symbol": "DODO",
-          "text": "Only meme posts and exchange-flow lists on X; nothing new from the project or outlets."
+          "symbol": "MARSCOIN",
+          "text": "Only meme and promotion posts on X; nothing new from the project or outlets."
         }
       ]
     },
@@ -1073,8 +1073,8 @@
   },
   "seo_competitors": {
     "as_of": "2026-12-16",
-    "window": "Pintu news and academy feed (65 posts, 14-15 December) and Indodax Academy (76 posts, 10-16 December). Pluang's news list could not be read on 16 December.",
-    "summary": "Indodax is covering Bitcoin's drop toward $43,000 and its causes, the Fed and Bank of Japan, Arthur Hayes's altcoin buys and Hyperliquid funds. Pintu's feed is mostly exchange-rate, gold and US stock pages, with crypto pieces on the weekly death cross, Hayes's liquidity view, Hyperliquid and the quantum race.",
+    "window": "Pintu news and academy feed (65 posts, 14-15 December), Indodax Academy (76 posts, 10-16 December) and Pluang's crypto news list (60 posts, 16 December).",
+    "summary": "Pluang and Indodax are covering Bitcoin's fall toward $43,000-45,000, how low it could go (CryptoQuant, Peter Schiff), the quantum-safety debate and companies moving Bitcoin to exchanges. Pluang alone ran about ten quantum pieces in one day, including old 'dormant' coins starting to move. Pintu's feed is mostly exchange-rate, gold and US stock pages, with a few crypto pieces on the death cross, Hyperliquid and Arthur Hayes.",
     "competitors": [
       {
         "name": "Indodax",
@@ -1122,9 +1122,25 @@
       },
       {
         "name": "Pluang",
-        "posts": 0,
-        "focus": "Not available today: the news list needs a browser session that could not run on this machine.",
-        "examples": []
+        "posts": 60,
+        "focus": "Short news flashes: quantum-safety proposals and dormant coins moving, Metaplanet and Trump Media transfers, bottom estimates and Ethereum.",
+        "examples": [
+          {
+            "title": "bitcoin tidak aktif pindahkan 23100 btc kekhawatiran keamanan kuantum",
+            "url": "https://pluang.com/news-feed/bitcoin-tidak-aktif-pindahkan-23100-btc-kekhawatiran-keamanan-kuantum",
+            "date": "2026-12-16"
+          },
+          {
+            "title": "metaplanet transfer 18935 bitcoin ke coinbase prime",
+            "url": "https://pluang.com/news-feed/metaplanet-transfer-18935-bitcoin-ke-coinbase-prime",
+            "date": "2026-12-16"
+          },
+          {
+            "title": "peter schiff peringatkan bitcoin bisa turun ke 25000",
+            "url": "https://pluang.com/news-feed/peter-schiff-peringatkan-bitcoin-bisa-turun-ke-25000",
+            "date": "2026-12-16"
+          }
+        ]
       }
     ],
     "topics": [
@@ -1132,7 +1148,8 @@
         "topic": "Why is Bitcoin falling again?",
         "covered_by": [
           "Indodax",
-          "Pintu"
+          "Pintu",
+          "Pluang"
         ],
         "priority": "High",
         "angle": "Causes of the drop toward $43,000-45,000, e.g. Indodax's 'Harga Bitcoin Kembali Anjlok ke $43.000, Ini 3 Faktor Pemicunya'.",
@@ -1151,20 +1168,32 @@
         "topic": "Hyperliquid (HYPE)",
         "covered_by": [
           "Indodax",
-          "Pintu"
+          "Pintu",
+          "Pluang"
         ],
         "priority": "High",
         "angle": "Pintu's 'Apa Itu Hyperliquid (HYPE)?' guide and Indodax on Bitwise adding HYPE and Arthur Hayes buying it.",
         "action": "Publish or refresh 'what is Hyperliquid?' with the revenue data and the criticism; likely to draw searches because HYPE is holding up. Check against Reku's pages."
       },
       {
+        "topic": "How low can Bitcoin go?",
+        "covered_by": [
+          "Indodax",
+          "Pluang"
+        ],
+        "priority": "High",
+        "angle": "Bottom estimates after the fall, e.g. Pluang on CryptoQuant's $30,000 worst case and Peter Schiff's $25,000 warning, and Indodax on CryptoQuant's spot-demand data.",
+        "action": "Publish 'what is a bear-market bottom and how do analysts estimate it?' citing the estimates as opinions, with $43,018 (the 30-day low) as today's reference level. Check against Reku's pages."
+      },
+      {
         "topic": "Quantum safety",
         "covered_by": [
           "Indodax",
-          "Pintu"
+          "Pintu",
+          "Pluang"
         ],
-        "priority": "Medium",
-        "angle": "Pintu's 'Perlombaan Blockchain Altcoin Mengejar Komputer Kuantum' and Indodax's piece on Grayscale's view of new wallet security.",
+        "priority": "High",
+        "angle": "Pluang ran about ten quantum pieces on 16 December (old dormant coins moving, JAN3 and Greg Maxwell on upgrade designs, Coinbase's vault upgrade), plus Pintu's 'Perlombaan Blockchain Altcoin Mengejar Komputer Kuantum'.",
         "action": "Update the 'is my Bitcoin safe from quantum computers?' page with Coinbase's 19 January 2027 date and BIP-363. Check against Reku's pages."
       },
       {
@@ -1190,7 +1219,8 @@
     ],
     "patterns": [
       "Pintu publishes many templated daily exchange-rate and gold-price pages (most of its 65 posts read today).",
-      "Indodax mixes daily market news with community profiles and 'Kini Hadir di INDODAX' listing posts."
+      "Indodax mixes daily market news with community profiles and 'Kini Hadir di INDODAX' listing posts.",
+      "Pluang posts many short English-sourced flashes in Bahasa Indonesia, several an hour, often on on-chain transfers."
     ]
   },
   "marketing_segments": {
@@ -1235,7 +1265,7 @@
         },
         {
           "what": "Update 'is Bitcoin safe from quantum computers?'",
-          "detail": "Add Coinbase's 19 January 2027 target and BIP-363 (PANews). Check against Reku's pages."
+          "detail": "Add Coinbase's 19 January 2027 target and BIP-363 (PANews); all three competitors covered quantum safety today. Check against Reku's pages."
         }
       ]
     },
