@@ -1014,58 +1014,58 @@
             "url": "https://www.panews.io/articles/01a27ccd-3b34-77da-87db-9f5b8ac0a9de"
           },
           "hype": {
-            "score": 55.0,
-            "level": "Medium",
+            "score": 95.4,
+            "level": "Strong",
             "calibrating": true,
-            "basis": "8 PANews stories (5 flagged important) and 5 pieces from Indodax and Pintu; X was not available today."
+            "basis": "8 PANews stories (5 flagged important), 6 widely shared X posts with about 21,700 likes and reposts, and 18 pieces from Indodax, Pintu and Pluang."
           },
-          "why": "Coinbase set 19 January 2027 for quantum-safe custody of client Bitcoin, the SHRINCS quantum-safe signature plan became Bitcoin proposal BIP-363, Vitalik Buterin tied Ethereum's next gas-limit increase to quantum-safe signatures, and CryptoQuant says Bitcoin with exposed public keys fell by 880,000 BTC since November. A crypto insurer says it may ask firms about their quantum plans at next year's renewals.",
-          "angle": "Users keep hearing that quantum computers could threaten crypto. The sources show the industry setting dates and proposals, while one Ethereum researcher warns that rushing to move funds can be riskier today than the threat itself. A calm 'what is changing and what you should (not) do' piece fits.",
+          "why": "Coinbase set 19 January 2027 for quantum-safe custody of client Bitcoin, the SHRINCS quantum-safe signature plan became Bitcoin proposal BIP-363, and Bitcoin Magazine reports 625 contributors used AI agents to look for flaws in it without finding critical ones. On-chain data cited by Bitcoin Magazine and Galaxy (via Pluang) show record amounts of old, long-dormant Bitcoin moving to new addresses, which many read as owners moving to safer address types. An Ethereum researcher warned that rushing to new wallets may currently be riskier than the threat itself.",
+          "angle": "Users keep hearing that quantum computers could threaten crypto. The sources show the industry setting dates and testing upgrades, and some long-time holders already moving coins, while experts say most people need not act now. A calm 'what is changing and what you should (not) do' piece fits.",
           "ideas": [
-            "Explainer post: 'Quantum-safe Bitcoin: what Coinbase, BIP-363 and Ethereum announced this week'",
-            "Short video: 'Should you move your coins because of quantum computers? Not yet, here is why'"
+            "Explainer post: 'Quantum-safe Bitcoin: what Coinbase, BIP-363 and the AI bug hunt mean for you'",
+            "Short video: 'Why are 15-year-old Bitcoin wallets suddenly moving?'"
           ]
         },
         {
           "rank": 2,
-          "topic": "Hyperliquid in focus",
+          "topic": "Stablecoin licences and stocks on crypto rails",
           "headline": {
-            "title": "Delphi Digital: Hyperliquid's November Revenue Nearly Twice Ethereum and Solana Combined",
+            "title": "US SEC Issues No-Action Letter to WisdomTree, Clearing Way for Onchain Trading of Tokenized ETF",
             "source": "PANews",
-            "url": "https://www.panews.io/articles/01a27cd8-7986-739a-9cfa-9ce2bae9a73b"
+            "url": "https://www.panews.io/articles/01a27a57-010e-70b1-80a9-2694f7b0df94"
           },
           "hype": {
-            "score": 55.0,
-            "level": "Medium",
+            "score": 91.4,
+            "level": "Strong",
             "calibrating": true,
-            "basis": "6 PANews stories (2 flagged important) and 6 pieces from Indodax and Pintu; X was not available today."
+            "basis": "7 PANews stories (2 flagged important), 8 widely shared X posts with about 17,600 likes and reposts, and 5 pieces from Pintu and Pluang."
           },
-          "why": "Delphi Digital says Hyperliquid's November revenue was nearly twice Ethereum's and Solana's combined; US HYPE funds and Bitwise kept adding HYPE; and DRW's founder criticised the exchange for publishing traders' positions (Bloomberg via PANews). Pintu published a 'what is Hyperliquid' guide on 15 December.",
-          "angle": "HYPE is one of the few large coins holding up this month, which makes people curious. A useful piece explains how a trading platform earns revenue, why that matters for its token, and the risks critics point out, without price promises.",
+          "why": "The SEC gave WisdomTree a no-action letter so its 500-stock fund can trade on a blockchain; posts on X called it 'an ETF that brings 500 US stocks into crypto wallets'. The US banking regulator (OCC) also opened licence applications for stablecoin issuers, who need approval from 18 January 2027, and stablecoin card spending hit a record $1.48 billion in November (Crypto Briefing via PANews).",
+          "angle": "Two plain questions for users: what does it mean to hold a stock fund in a crypto wallet, and what does a US stablecoin licence change for the coins they use. The SEC step is a no-action letter for one fund, not a blanket approval, and the content should say so.",
           "ideas": [
-            "FAQ article: 'What is Hyperliquid and why is everyone talking about its revenue?'",
-            "Carousel: 'Three numbers behind HYPE this week' (revenue, fund inflows, the criticism)"
+            "FAQ article: 'Stocks in a crypto wallet: what the SEC actually allowed this week'",
+            "Carousel: 'US stablecoin licences in 4 slides: who needs one, from when, and why it matters'"
           ]
         },
         {
           "rank": 3,
-          "topic": "Hacks and stolen-fund laundering",
+          "topic": "Hacks and wallet security",
           "headline": {
             "title": "Binance Hot Wallet Attacker Swapped Over 32,600 ETH to BTC via Thorchain Cross-Chain in Past 24 Hours",
             "source": "PANews",
             "url": "https://www.panews.io/articles/01a27c66-14e5-71e4-92e1-d20476b72f3c"
           },
           "hype": {
-            "score": 50.0,
-            "level": "Medium",
+            "score": 90.9,
+            "level": "Strong",
             "calibrating": true,
-            "basis": "7 PANews stories (2 flagged important) and 2 pieces from Indodax and Pintu; X was not available today."
+            "basis": "7 PANews stories (2 flagged important), 4 widely shared X posts with about 11,400 likes and reposts, and 3 pieces from Indodax, Pintu and Pluang."
           },
-          "why": "The attacker behind the October Binance hot-wallet theft swapped about 32,600 ETH (about $45 million) into Bitcoin through THORChain in 24 hours (Beosin via PANews). Software supply-chain attacks hit the Mailbird email app and the Bex platform, two small BSC and Base tokens lost about $70,000 each, and Pintu explained why genuine Kraken support emails can still be a phishing risk.",
-          "angle": "Security news is a reminder, not a scare story: how stolen funds are moved, why fake updates and fake support messages are a common way in, and simple habits that protect an account.",
+          "why": "The attacker behind the October Binance hot-wallet theft swapped about 32,600 ETH (about $45 million) into Bitcoin through THORChain in 24 hours (Beosin via PANews). Ledger published its full report on the random-number flaw that exposed some Taproot accounts, Binance warned iPhone users about the 'Hotd0g' iOS flaw, and fake software updates hit the Mailbird email app (PANews).",
+          "angle": "Security news is a reminder, not a scare story: keep wallet apps and phones updated from official sources, be wary of unexpected updates and support messages, and know how stolen funds get traced.",
           "ideas": [
-            "Explainer post: '5 signs a crypto support email or app update is fake'",
-            "Short video: 'How hackers try to hide stolen crypto, and why it is getting harder'"
+            "Explainer post: '5 signs a crypto app update or support email is fake'",
+            "Short video: 'Ledger's Taproot flaw explained: who was affected and what to do'"
           ]
         }
       ]
