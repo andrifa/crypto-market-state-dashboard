@@ -4272,9 +4272,9 @@ date,close,regime,direction,sentiment_band,conviction,cycle,trend_score,momentum
 2026-12-12,47602.0625,Bear,weakening,Extreme Fear,72.0,capitulation,-0.285,-0.588,-0.842,HOLD budget + prepare a scale-up plan
 2026-12-13,47585.7734375,Bear,weakening,Extreme Fear,72.0,capitulation,-0.299,-0.649,-0.819,HOLD budget + prepare a scale-up plan
 2026-12-14,45696.640625,Bear,weakening,Extreme Fear,72.0,capitulation,-0.322,-0.462,-0.801,HOLD budget + prepare a scale-up plan
-2026-12-15,44306.35,Bear,weakening,Extreme Fear,72.0,capitulation,-0.34,-0.482,-0.679,HOLD budget + prepare a scale-up plan
-2026-12-16,44038.03,Bear,weakening,Extreme Fear,85.0,mid / late-bear,-0.353,-0.501,-0.537,CUT / defend tightly with a stop-loss
-2026-12-17,44843.37,Bear,weakening,Extreme Fear,77.0,mid / late-bear,-0.36,-0.393,-0.402,CUT / defend tightly with a stop-loss
+2026-12-15,44234.39453125,Bear,weakening,Extreme Fear,72.0,capitulation,-0.34,-0.482,-0.679,HOLD budget + prepare a scale-up plan
+2026-12-16,43988.5390625,Bear,weakening,Extreme Fear,85.0,mid / late-bear,-0.353,-0.501,-0.537,CUT / defend tightly with a stop-loss
+2026-12-17,44772.53515625,Bear,weakening,Extreme Fear,77.0,mid / late-bear,-0.361,-0.393,-0.402,CUT / defend tightly with a stop-loss
 2026-12-18,45741.63,Bear,weakening,Extreme Fear,72.0,capitulation,-0.365,-0.518,-0.616,HOLD budget + prepare a scale-up plan
 2026-12-19,47076.66,Bear,weakening,Extreme Fear,85.0,mid / late-bear,-0.365,-0.614,-0.318,CUT / defend tightly with a stop-loss
 2026-12-20,46442.97,Bear,weakening,Extreme Fear,85.0,mid / late-bear,-0.376,-0.732,-0.338,CUT / defend tightly with a stop-loss
@@ -4282,4 +4282,7 @@ date,close,regime,direction,sentiment_band,conviction,cycle,trend_score,momentum
 2026-12-22,48033.77,Bear,weakening,Extreme Fear,85.0,capitulation,-0.381,-0.573,-0.579,HOLD budget + prepare a scale-up plan
 2026-12-23,47067.71,Bear,weakening,Extreme Fear,85.0,mid / late-bear,-0.392,-0.606,-0.366,CUT / defend tightly with a stop-loss
 2026-12-24,49212.94,Bear,weakening,Extreme Fear,85.0,mid / late-bear,-0.385,-0.578,-0.273,CUT / defend tightly with a stop-loss
-2026-12-25,49605.74,Bear,weakening,Extreme Fear,85.0,capitulation,-0.387,-0.575,-0.582,HOLD budget + prepare a scale-up plan
+2026-12-25,49907.12,Bear,weakening,Extreme Fear,85.0,mid / late-bear,-0.385,-0.724,-0.369,CUT / defend tightly with a stop-loss
+2026-12-26,49345.75,Bear,weakening,Extreme Fear,85.0,capitulation,-0.393,-0.72,-0.587,HOLD budget + prepare a scale-up plan
+2026-12-27,49282.2,Bear,weakening,Extreme Fear,85.0,capitulation,-0.397,-0.706,-0.57,HOLD budget + prepare a scale-up plan
+2026-12-28,48569.81,Bear,weakening,Extreme Fear,85.0,mid / late-bear,-0.406,-0.705,-0.516,CUT / defend tightly with a stop-loss
